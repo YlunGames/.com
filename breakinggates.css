@@ -427,8 +427,7 @@ body
    right: 0;
    bottom: 0;
    left: 0;
-   background-color: #F8F9FA;
-   opacity: 0.33;
+   background-image: linear-gradient(to right, #000000 0%, rgba(0,0,0,0.00) 100%);
 }
 #wb_Heading1
 {
@@ -443,10 +442,10 @@ body
 #Heading1
 {
    color: #FFFFFF;
-   font-family: Arial;
-   font-weight: bold;
+   font-family: "Fraunces";
+   font-weight: 600;
    font-style: normal;
-   font-size: 43px;
+   font-size: 53px;
    margin: 0;
    text-align: left;
    text-transform: none;
@@ -485,10 +484,10 @@ body
 }
 #wb_Text3
 {
-   color: #4F4F4F;
-   font-family: Arial;
+   color: #F5F5F5;
+   font-family: Inter;
    font-weight: normal;
-   font-size: 24px;
+   font-size: 21px;
 }
 #wb_Text3 div
 {
@@ -590,19 +589,21 @@ body
    width: 100%;
    height: 100%;
 }
-#YouTube1
+#YouTube1 img
 {
-   box-sizing: border-box;
    left: 0;
    top: 0;
    width: 100%;
    height: 100%;
-   border: 10px solid #FF8C00;
-   border-image-slice: 1;
-   border-image-width: 10px;
-   border-image-repeat: stretch;
-   border-image-source: radial-gradient(circle, #A5C8EA 0%, #7BB2EE 49%, #4AA0F7 50%, #B6FBFE 100%);
-   box-shadow: 0px 0px 15px #4F4F4F;
+   border: 5px groove rgba(0,191,255,0.09);
+   border-radius: 0px;
+   box-shadow: 0px 0px 10px #4F4F4F;
+}
+#YouTube1
+{
+   display: block;
+   width: 100%;
+   height: 100%;
 }
 #wb_Heading2
 {
@@ -1840,7 +1841,7 @@ body
    position: absolute;
    text-align: center;
    left: 0px;
-   top: 3935px;
+   top: 4138px;
    width: 100%;
    height: 408px;
    z-index: 51;
@@ -1973,7 +1974,7 @@ body
    position: absolute;
    text-align: center;
    left: 0px;
-   top: 2502px;
+   top: 2705px;
    width: 100%;
    height: 1438px;
    z-index: 52;
@@ -1985,7 +1986,7 @@ body
    left: 0px;
    top: 0px;
    width: 100%;
-   height: 645px;
+   height: 848px;
    z-index: 55;
 }
 #SlideShow2_back
@@ -2163,10 +2164,10 @@ body
 #wb_Text3
 {
    position: absolute;
-   left: 630px;
-   top: 443px;
-   width: 696px;
-   height: 108px;
+   left: 627px;
+   top: 585px;
+   width: 575px;
+   height: 174px;
    text-align: justify;
    z-index: 47;
 }
@@ -2253,7 +2254,7 @@ body
    position: absolute;
    text-align: center;
    left: 0px;
-   top: 645px;
+   top: 848px;
    width: 100%;
    height: 1323px;
    z-index: 54;
@@ -2291,10 +2292,10 @@ body
 #wb_Heading1
 {
    position: absolute;
-   left: 632px;
-   top: 377px;
-   width: 686px;
-   height: 57px;
+   left: 628px;
+   top: 375px;
+   width: 573px;
+   height: 199px;
    z-index: 45;
 }
 #title_Container
@@ -2310,7 +2311,7 @@ body
    position: absolute;
    text-align: center;
    left: 0px;
-   top: 1966px;
+   top: 2169px;
    width: 100%;
    height: 548px;
    z-index: 53;
@@ -2355,10 +2356,10 @@ body
 #wb_YouTube1
 {
    position: absolute;
-   left: 1425px;
-   top: 117px;
-   width: 644px;
-   height: 362px;
+   left: 1424px;
+   top: 114px;
+   width: 634px;
+   height: 352px;
    z-index: 50;
 }
 #Layer1_Container
@@ -2624,9 +2625,9 @@ body
    display: inline;
    margin: 0;
    padding: 0;
-   font-size: 43px;
-   font-family: Arial;
-   font-weight: bold;
+   font-size: 53px;
+   font-family: "Fraunces";
+   font-weight: 600;
    font-style: normal;
    text-decoration: none;
 }
@@ -2641,10 +2642,10 @@ body
 #Heading1
 {
    color: #FFFFFF;
-   font-family: Arial;
-   font-weight: bold;
+   font-family: "Fraunces";
+   font-weight: 600;
    font-style: normal;
-   font-size: 43px;
+   font-size: 53px;
    text-align: center;
    text-transform: none;
    text-shadow: 0px 0px 5px rgba(79,79,79,0.50);
@@ -2672,6 +2673,7 @@ body
    height: 115px;
    visibility: visible;
    display: inline;
+   box-shadow: 0px 0px 0px #4F4F4F;
 }
 #wb_Text3
 {
@@ -2702,8 +2704,8 @@ body
 {
    left: 680px;
    top: 125px;
-   width: 548px;
-   height: 308px;
+   width: 538px;
+   height: 298px;
    visibility: visible;
    display: inline;
    margin: 0;
@@ -3426,9 +3428,9 @@ body
    display: inline;
    margin: 0;
    padding: 0;
-   font-size: 43px;
-   font-family: Arial;
-   font-weight: bold;
+   font-size: 53px;
+   font-family: "Fraunces";
+   font-weight: 600;
    font-style: normal;
    text-decoration: none;
 }
@@ -3443,10 +3445,10 @@ body
 #Heading1
 {
    color: #FFFFFF;
-   font-family: Arial;
-   font-weight: bold;
+   font-family: "Fraunces";
+   font-weight: 600;
    font-style: normal;
-   font-size: 43px;
+   font-size: 53px;
    text-align: center;
    text-transform: none;
    text-shadow: 0px 0px 5px rgba(79,79,79,0.50);
@@ -3474,6 +3476,7 @@ body
    height: 96px;
    visibility: visible;
    display: inline;
+   box-shadow: 0px 0px 0px #4F4F4F;
 }
 #wb_Text3
 {
@@ -3504,8 +3507,8 @@ body
 {
    left: 50px;
    top: 275px;
-   width: 668px;
-   height: 375px;
+   width: 658px;
+   height: 365px;
    visibility: visible;
    display: inline;
    margin: 0;
@@ -4229,8 +4232,8 @@ body
    margin: 0;
    padding: 0;
    font-size: 37px;
-   font-family: Arial;
-   font-weight: bold;
+   font-family: "Fraunces";
+   font-weight: 600;
    font-style: normal;
    text-decoration: none;
 }
@@ -4245,8 +4248,8 @@ body
 #Heading1
 {
    color: #FFFFFF;
-   font-family: Arial;
-   font-weight: bold;
+   font-family: "Fraunces";
+   font-weight: 600;
    font-style: normal;
    font-size: 37px;
    text-align: center;
@@ -4276,6 +4279,7 @@ body
    height: 192px;
    visibility: visible;
    display: inline;
+   box-shadow: 0px 0px 0px #4F4F4F;
 }
 #wb_Text3
 {
@@ -4306,8 +4310,8 @@ body
 {
    left: 10px;
    top: 275px;
-   width: 354px;
-   height: 199px;
+   width: 344px;
+   height: 189px;
    visibility: visible;
    display: inline;
    margin: 0;

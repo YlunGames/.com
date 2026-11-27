@@ -110,14 +110,14 @@ body
 {
    display: block;
    float: left;
-   color: #FFFFFF;
+   color: #F4EFE5;
    border: 0px solid #CCCCCC;
    border-radius: 0px;
    background-color: rgba(255,255,255,0.00);
    background-image: none;
-   font-family: Arial;
+   font-family: Inter;
    font-weight: bold;
-   font-size: 21px;
+   font-size: 19px;
    font-style: normal;
    text-decoration: none;
    text-transform: none;
@@ -212,7 +212,7 @@ body
    background-image: none;
    border: 0px solid #CCCCCC;
    color: #FFFFFF;
-   font-family: Arial;
+   font-family: Inter;
    font-weight: normal;
    font-size: 21px;
    font-style: italic;
@@ -241,9 +241,9 @@ body
 }
 #CssMenu1 li i
 {
-   font-size: 21px;
+   font-size: 19px;
    margin-right: 5px;
-   width: 23px;
+   width: 21px;
 }
 @media all and (max-width:320px) 
 {
@@ -773,7 +773,7 @@ body
 }
 #wb_ThemeableButton2
 {
-   border-radius: 15px;
+   border-radius: 0px;
    margin: 0;
    vertical-align: top;
 }
@@ -796,20 +796,20 @@ body
 }
 #wb_ThemeableButton2 .ui-corner-all, #wb_ThemeableButton2 .ui-corner-left
 {
-   border-bottom-left-radius: 15px;
-   border-top-left-radius: 15px;
+   border-bottom-left-radius: 0px;
+   border-top-left-radius: 0px;
 }
 #wb_ThemeableButton2 .ui-corner-all, #wb_ThemeableButton2 .ui-corner-right
 {
-   border-bottom-right-radius: 15px;
-   border-top-right-radius: 15px;
+   border-bottom-right-radius: 0px;
+   border-top-right-radius: 0px;
 }
 #wb_ThemeableButton2 .ui-button
 {
-   background-color: rgba(254,203,49,0.00);
+   background-color: #FECB31;
    background-image: none;
    border: 4px solid #FECB31;
-   color: #F6F6F6;
+   color: #4F4F4F;
 }
 #wb_ThemeableButton2 .ui-state-hover, #wb_ThemeableButton2 .ui-button:hover
 {
@@ -941,7 +941,7 @@ body
 }
 #wb_ThemeableButton1
 {
-   border-radius: 15px;
+   border-radius: 0px;
    margin: 0;
    vertical-align: top;
 }
@@ -964,20 +964,20 @@ body
 }
 #wb_ThemeableButton1 .ui-corner-all, #wb_ThemeableButton1 .ui-corner-left
 {
-   border-bottom-left-radius: 15px;
-   border-top-left-radius: 15px;
+   border-bottom-left-radius: 0px;
+   border-top-left-radius: 0px;
 }
 #wb_ThemeableButton1 .ui-corner-all, #wb_ThemeableButton1 .ui-corner-right
 {
-   border-bottom-right-radius: 15px;
-   border-top-right-radius: 15px;
+   border-bottom-right-radius: 0px;
+   border-top-right-radius: 0px;
 }
 #wb_ThemeableButton1 .ui-button
 {
-   background-color: rgba(254,203,49,0.00);
+   background-color: #FECB31;
    background-image: none;
    border: 4px solid #FECB31;
-   color: #F6F6F6;
+   color: #4F4F4F;
 }
 #wb_ThemeableButton1 .ui-state-hover, #wb_ThemeableButton1 .ui-button:hover
 {
@@ -1004,14 +1004,33 @@ body
    border-radius: 0px;
    box-shadow: 0px 10px 10px rgba(79,79,79,0.20);
 }
+#Banner_1-overlay
+{
+   position: absolute;
+   top: 0;
+   right: 0;
+   bottom: 0;
+   left: 0;
+   background-image: linear-gradient(to right, #000000 0%, rgba(0,0,0,0.00) 100%);
+}
 #wb_Image3
 {
    vertical-align: top;
 }
 #Image3
 {
-   border: 0px solid #000000;
-   border-radius: 0px;
+   border-top-width: 0px;
+   border-right-width: 0px;
+   border-bottom-width: 0px;
+   border-left-width: 0px;
+   border-top-style: solid;
+   border-right-style: solid;
+   border-bottom-style: solid;
+   border-left-style: solid;
+   border-top-color: #000000;
+   border-right-color: #000000;
+   border-bottom-color: #000000;
+   border-left-color: #000000;
    padding: 0;
    animation: slide-down-in 1000ms linear 1000ms 1 normal both;
    margin: 0;
@@ -1033,10 +1052,10 @@ body
 }
 #wb_Text2
 {
-   color: #673A1F;
-   font-family: Arial;
+   color: #E7DFD0;
+   font-family: Inter;
    font-weight: normal;
-   font-size: 27px;
+   font-size: 21px;
 }
 #wb_Text2 div
 {
@@ -1050,12 +1069,12 @@ body
    border-radius: 0px;
    padding: 0;
    margin: 0;
-   text-align: center;
+   text-align: left;
    animation: animate-fade-in-up 1000ms linear 0ms 1 normal both;
 }
 #wb_title_banner_1 div
 {
-   text-align: center;
+   text-align: left;
 }
 #wb_Text5 
 {
@@ -1316,22 +1335,6 @@ body
    color: inherit;
    text-decoration: inherit;
 }
-#wb_Image4
-{
-   vertical-align: top;
-}
-#Image4
-{
-   border: 0px solid #000000;
-   border-radius: 0px;
-   padding: 0;
-   animation: animate-fade-in-up 1000ms linear 0ms 1 normal both;
-   margin: 0;
-   left: 0;
-   top: 0;
-   width: 100%;
-   height: 100%;
-}
 #wb_Text8 
 {
    background-color: transparent;
@@ -1340,37 +1343,80 @@ body
    border-radius: 0px;
    padding: 0;
    margin: 0;
-   text-align: center;
+   text-align: left;
    animation: slide-down-in 1000ms linear 1000ms 1 normal both;
 }
 #wb_Text8 div
 {
-   text-align: center;
+   text-align: left;
 }
 #lg_navbar
 {
-   background-color: rgba(103,58,31,0.80);
+   background-color: rgba(109,98,63,0.97);
    background-image: none;
+   border: 1px solid rgba(244,239,229,0.06);
    border-radius: 0px;
+   box-shadow: 0px 0px 18px rgba(79,79,79,0.08);
+}
+#wb_main_characters
+{
+   vertical-align: top;
+}
+#main_characters
+{
+   border-top-width: 0px;
+   border-right-width: 0px;
+   border-bottom-width: 0px;
+   border-left-width: 0px;
+   border-top-style: solid;
+   border-right-style: solid;
+   border-bottom-style: solid;
+   border-left-style: solid;
+   border-top-color: #000000;
+   border-right-color: #000000;
+   border-bottom-color: #000000;
+   border-left-color: #000000;
+   padding: 0;
+   animation: animate-fade-in-right 1000ms ease-in 1000ms 1 normal both;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_title_banner_mobile 
+{
+   background-color: transparent;
+   background-image: none;
+   border: 0px solid #000000;
+   border-radius: 0px;
+   padding: 0;
+   margin: 0;
+   text-align: left;
+   animation: animate-fade-in-up 1000ms linear 0ms 1 normal both;
+}
+#wb_title_banner_mobile div
+{
+   text-align: left;
 }
 #RollOver1
 {
    position: absolute;
    left: 1895px;
-   top: 17px;
+   top: 24px;
    width: 28px;
    height: 28px;
    overflow: hidden;
-   z-index: 24;
+   z-index: 25;
 }
 #wb_CssMenu1
 {
    position: absolute;
    left: 1243px;
-   top: 12px;
+   top: 26px;
    width: 620px;
    height: 39px;
-   z-index: 22;
+   z-index: 23;
 }
 #wb_ThemeableButton1
 {
@@ -1403,11 +1449,11 @@ body
 {
    position: absolute;
    left: 1987px;
-   top: 18px;
+   top: 25px;
    width: 28px;
    height: 28px;
    overflow: hidden;
-   z-index: 27;
+   z-index: 28;
 }
 #wb_OverlayMenu1
 {
@@ -1417,7 +1463,7 @@ body
    width: 56px;
    height: 49px;
    visibility: hidden;
-   z-index: 23;
+   z-index: 24;
 }
 #wb_Image1
 {
@@ -1426,7 +1472,7 @@ body
    top: 12px;
    width: 209px;
    height: 36px;
-   z-index: 21;
+   z-index: 22;
 }
 #wb_Image2
 {
@@ -1450,10 +1496,10 @@ body
 #wb_Image3
 {
    position: absolute;
-   left: 1322px;
-   top: 561px;
-   width: 60px;
-   height: 37px;
+   left: 631px;
+   top: 629px;
+   width: 22px;
+   height: 13px;
    text-align: center;
    z-index: 18;
 }
@@ -1481,20 +1527,20 @@ body
    position: absolute;
    text-align: center;
    left: 0px;
-   top: 1269px;
+   top: 1318px;
    width: 100%;
    height: 237px;
-   z-index: 28;
+   z-index: 29;
 }
-#wb_Image4
+#wb_title_banner_mobile
 {
    position: absolute;
-   left: 1258px;
-   top: 100px;
-   width: 189px;
-   height: 153px;
-   text-align: center;
-   z-index: 19;
+   left: 628px;
+   top: 126px;
+   width: 523px;
+   height: 202px;
+   visibility: hidden;
+   z-index: 21;
 }
 #wb_Text6
 {
@@ -1519,10 +1565,10 @@ body
    position: absolute;
    text-align: center;
    left: 0px;
-   top: 965px;
+   top: 1014px;
    width: 100%;
    height: 304px;
-   z-index: 29;
+   z-index: 30;
 }
 #wb_TextMenu1
 {
@@ -1554,7 +1600,7 @@ body
 }
 #lg_navbar_Container
 {
-   width: 2700px;
+   width: 2698px;
    position: relative;
    margin-left: auto;
    margin-right: auto;
@@ -1563,11 +1609,10 @@ body
 #wb_title_banner_1
 {
    position: absolute;
-   left: 892px;
-   top: 286px;
-   width: 918px;
-   height: 36px;
-   text-align: center;
+   left: 628px;
+   top: 126px;
+   width: 523px;
+   height: 202px;
    z-index: 17;
 }
 #wb_Image6
@@ -1620,10 +1665,10 @@ body
 #wb_Text2
 {
    position: absolute;
-   left: 892px;
-   top: 336px;
-   width: 918px;
-   height: 124px;
+   left: 628px;
+   top: 359px;
+   width: 649px;
+   height: 188px;
    text-align: justify;
    z-index: 16;
 }
@@ -1631,11 +1676,11 @@ body
 {
    position: absolute;
    text-align: center;
-   left: 0%;
+   left: 1px;
    top: 0px;
    width: 100%;
-   height: 62px;
-   z-index: 32;
+   height: 72px;
+   z-index: 50;
 }
 #wb_Text3
 {
@@ -1647,6 +1692,16 @@ body
    text-align: justify;
    z-index: 13;
 }
+#wb_main_characters
+{
+   position: absolute;
+   left: 1379px;
+   top: 79px;
+   width: 683px;
+   height: 560px;
+   text-align: center;
+   z-index: 20;
+}
 #Banner_1
 {
    position: absolute;
@@ -1654,8 +1709,8 @@ body
    left: 0px;
    top: 0px;
    width: 100%;
-   height: 620px;
-   z-index: 31;
+   height: 670px;
+   z-index: 32;
 }
 #wb_bg_title
 {
@@ -1679,11 +1734,11 @@ body
 {
    position: absolute;
    left: 2034px;
-   top: 17px;
+   top: 24px;
    width: 28px;
    height: 28px;
    overflow: hidden;
-   z-index: 25;
+   z-index: 26;
 }
 #wb_ThemeableButton2
 {
@@ -1698,31 +1753,30 @@ body
 {
    position: absolute;
    left: 1941px;
-   top: 17px;
+   top: 24px;
    width: 28px;
    height: 28px;
    overflow: hidden;
-   z-index: 26;
+   z-index: 27;
 }
 #wb_Text8
 {
    position: absolute;
-   left: 541px;
-   top: 489px;
-   width: 1619px;
-   height: 72px;
-   text-align: center;
-   z-index: 20;
+   left: 666px;
+   top: 619px;
+   width: 99px;
+   height: 32px;
+   z-index: 19;
 }
 #bg_banner
 {
    position: absolute;
    text-align: center;
    left: 0px;
-   top: 620px;
+   top: 669px;
    width: 100%;
    height: 345px;
-   z-index: 30;
+   z-index: 31;
 }
 @media only screen and (min-width: 1280px) and (max-width: 2699px)
 {
@@ -1790,8 +1844,8 @@ body
 }
 #wb_Image1
 {
-   left: 52px;
-   top: 12px;
+   left: 51px;
+   top: 11px;
    width: 209px;
    height: 36px;
    visibility: visible;
@@ -1801,8 +1855,8 @@ body
 }
 #wb_CssMenu1
 {
-   left: 410px;
-   top: 13px;
+   left: 409px;
+   top: 16px;
    width: 620px;
    height: 39px;
    visibility: visible;
@@ -1816,14 +1870,14 @@ body
 }
 #wb_CssMenu1 a
 {
-   color: #FFFFFF;
+   color: #F4EFE5;
    border: 0px solid #CCCCCC;
    border-radius: 0px;
    background-color: rgba(255,255,255,0.00);
    background-image: none;
-   font-family: Arial;
+   font-family: Inter;
    font-weight: bold;
-   font-size: 21px;
+   font-size: 19px;
    font-style: normal;
    text-decoration: none;
    text-transform: none;
@@ -1869,7 +1923,7 @@ body
    background-color: rgba(132,78,40,0.80);
    border: 0px solid #CCCCCC;
    color: #FFFFFF;
-   font-family: Arial;
+   font-family: Inter;
    font-weight: normal;
    font-size: 21px;
    font-style: italic;
@@ -1889,8 +1943,8 @@ body
 }
 #wb_OverlayMenu1
 {
-   left: 500px;
-   top: 6px;
+   left: 499px;
+   top: 5px;
    width: 56px;
    height: 49px;
    visibility: hidden;
@@ -1935,8 +1989,8 @@ body
 }
 #RollOver1
 {
-   left: 1061px;
-   top: 16px;
+   left: 1060px;
+   top: 15px;
    width: 28px;
    height: 28px;
    visibility: visible;
@@ -1944,8 +1998,8 @@ body
 }
 #RollOver2
 {
-   left: 1200px;
-   top: 17px;
+   left: 1199px;
+   top: 16px;
    width: 28px;
    height: 28px;
    visibility: visible;
@@ -1953,8 +2007,8 @@ body
 }
 #RollOver3
 {
-   left: 1107px;
-   top: 15px;
+   left: 1106px;
+   top: 14px;
    width: 28px;
    height: 28px;
    visibility: visible;
@@ -1962,8 +2016,8 @@ body
 }
 #RollOver7
 {
-   left: 1153px;
-   top: 16px;
+   left: 1152px;
+   top: 15px;
    width: 28px;
    height: 28px;
    visibility: visible;
@@ -2114,10 +2168,10 @@ body
 }
 #wb_Image3
 {
-   left: 613px;
-   top: 548px;
-   width: 59px;
-   height: 33px;
+   left: 184px;
+   top: 527px;
+   width: 33px;
+   height: 22px;
    visibility: visible;
    display: inline;
    margin: 0;
@@ -2125,10 +2179,10 @@ body
 }
 #wb_Text2
 {
-   left: 181px;
-   top: 351px;
-   width: 918px;
-   height: 67px;
+   left: 53px;
+   top: 342px;
+   width: 516px;
+   height: 145px;
    visibility: visible;
    display: inline;
 }
@@ -2141,10 +2195,10 @@ body
 }
 #wb_title_banner_1
 {
-   left: 185px;
-   top: 292px;
-   width: 918px;
-   height: 36px;
+   left: 53px;
+   top: 101px;
+   width: 516px;
+   height: 202px;
    visibility: visible;
    display: inline;
 }
@@ -2243,23 +2297,12 @@ body
 {
    margin: 0 0px 0 50px;
 }
-#wb_Image4
-{
-   left: 546px;
-   top: 116px;
-   width: 189px;
-   height: 153px;
-   visibility: visible;
-   display: inline;
-   margin: 0;
-   padding: 0;
-}
 #wb_Text8
 {
-   left: 534px;
-   top: 466px;
+   left: 226px;
+   top: 530px;
    width: 213px;
-   height: 72px;
+   height: 16px;
    visibility: visible;
    display: inline;
 }
@@ -2272,19 +2315,42 @@ body
 {
    left: 0px;
    top: 0px;
-   height: 61px;
+   height: 59px;
    visibility: visible;
    display: block;
-   box-shadow: 0px 0px 0px #4F4F4F;
 }
 #lg_navbar
 {
-   left: 0%;
    width: 100%;
 }
 #lg_navbar_Container
 {
-   width: 1280px;
+   width: 1276px;
+}
+#wb_main_characters
+{
+   left: 640px;
+   top: 130px;
+   width: 588px;
+   height: 469px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+   padding: 0;
+}
+#wb_title_banner_mobile
+{
+   left: 53px;
+   top: 101px;
+   width: 516px;
+   height: 202px;
+   visibility: hidden;
+   display: none;
+}
+#wb_title_banner_mobile
+{
+   margin: 0;
+   padding: 0;
 }
 }
 @media only screen and (min-width: 768px) and (max-width: 1279px)
@@ -2353,8 +2419,8 @@ body
 }
 #wb_Image1
 {
-   left: 53px;
-   top: 10px;
+   left: 52px;
+   top: 9px;
    width: 209px;
    height: 36px;
    visibility: visible;
@@ -2452,8 +2518,8 @@ body
 }
 #wb_OverlayMenu1
 {
-   left: 672px;
-   top: 6px;
+   left: 671px;
+   top: 5px;
    width: 56px;
    height: 49px;
    visibility: visible;
@@ -2498,8 +2564,8 @@ body
 }
 #RollOver1
 {
-   left: 10px;
-   top: 10px;
+   left: 9px;
+   top: 9px;
    width: 33px;
    height: 34px;
    visibility: hidden;
@@ -2507,8 +2573,8 @@ body
 }
 #RollOver2
 {
-   left: 10px;
-   top: 10px;
+   left: 9px;
+   top: 9px;
    width: 33px;
    height: 34px;
    visibility: hidden;
@@ -2516,8 +2582,8 @@ body
 }
 #RollOver3
 {
-   left: 10px;
-   top: 10px;
+   left: 9px;
+   top: 9px;
    width: 33px;
    height: 34px;
    visibility: hidden;
@@ -2525,8 +2591,8 @@ body
 }
 #RollOver7
 {
-   left: 10px;
-   top: 10px;
+   left: 9px;
+   top: 9px;
    width: 33px;
    height: 34px;
    visibility: hidden;
@@ -2677,10 +2743,10 @@ body
 }
 #wb_Image3
 {
-   left: 354px;
-   top: 567px;
-   width: 59px;
-   height: 33px;
+   left: 56px;
+   top: 575px;
+   width: 24px;
+   height: 15px;
    visibility: visible;
    display: inline;
    margin: 0;
@@ -2689,9 +2755,9 @@ body
 #wb_Text2
 {
    left: 51px;
-   top: 345px;
+   top: 238px;
    width: 664px;
-   height: 92px;
+   height: 120px;
    visibility: visible;
    display: inline;
 }
@@ -2704,10 +2770,10 @@ body
 }
 #wb_title_banner_1
 {
-   left: 53px;
-   top: 282px;
+   left: 56px;
+   top: 96px;
    width: 662px;
-   height: 36px;
+   height: 122px;
    visibility: visible;
    display: inline;
 }
@@ -2806,23 +2872,12 @@ body
 {
    margin: 0 0px 0 50px;
 }
-#wb_Image4
-{
-   left: 289px;
-   top: 103px;
-   width: 189px;
-   height: 153px;
-   visibility: visible;
-   display: inline;
-   margin: 0;
-   padding: 0;
-}
 #wb_Text8
 {
-   left: 278px;
-   top: 481px;
+   left: 94px;
+   top: 574px;
    width: 213px;
-   height: 72px;
+   height: 16px;
    visibility: visible;
    display: inline;
 }
@@ -2835,19 +2890,42 @@ body
 {
    left: 0px;
    top: 0px;
-   height: 60px;
+   height: 58px;
    visibility: visible;
    display: block;
-   box-shadow: 0px 0px 0px #4F4F4F;
 }
 #lg_navbar
 {
-   left: 0%;
    width: 100%;
 }
 #lg_navbar_Container
 {
-   width: 768px;
+   width: 764px;
+}
+#wb_main_characters
+{
+   left: 395px;
+   top: 350px;
+   width: 319px;
+   height: 260px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+   padding: 0;
+}
+#wb_title_banner_mobile
+{
+   left: 56px;
+   top: 96px;
+   width: 662px;
+   height: 122px;
+   visibility: hidden;
+   display: none;
+}
+#wb_title_banner_mobile
+{
+   margin: 0;
+   padding: 0;
 }
 }
 @media only screen and (max-width: 767px)
@@ -2916,8 +2994,8 @@ body
 }
 #wb_Image1
 {
-   left: 11px;
-   top: 12px;
+   left: 10px;
+   top: 11px;
    width: 209px;
    height: 36px;
    visibility: visible;
@@ -3015,8 +3093,8 @@ body
 }
 #wb_OverlayMenu1
 {
-   left: 315px;
-   top: 6px;
+   left: 314px;
+   top: 5px;
    width: 56px;
    height: 49px;
    visibility: visible;
@@ -3061,8 +3139,8 @@ body
 }
 #RollOver1
 {
-   left: 10px;
-   top: 10px;
+   left: 9px;
+   top: 9px;
    width: 33px;
    height: 34px;
    visibility: hidden;
@@ -3070,8 +3148,8 @@ body
 }
 #RollOver2
 {
-   left: 10px;
-   top: 10px;
+   left: 9px;
+   top: 9px;
    width: 33px;
    height: 34px;
    visibility: hidden;
@@ -3079,8 +3157,8 @@ body
 }
 #RollOver3
 {
-   left: 10px;
-   top: 10px;
+   left: 9px;
+   top: 9px;
    width: 33px;
    height: 34px;
    visibility: hidden;
@@ -3088,8 +3166,8 @@ body
 }
 #RollOver7
 {
-   left: 10px;
-   top: 10px;
+   left: 9px;
+   top: 9px;
    width: 33px;
    height: 34px;
    visibility: hidden;
@@ -3240,10 +3318,10 @@ body
 }
 #wb_Image3
 {
-   left: 143px;
-   top: 672px;
-   width: 59px;
-   height: 33px;
+   left: 174px;
+   top: 721px;
+   width: 29px;
+   height: 18px;
    visibility: visible;
    display: inline;
    margin: 0;
@@ -3251,10 +3329,10 @@ body
 }
 #wb_Text2
 {
-   left: 10px;
-   top: 362px;
+   left: 9px;
+   top: 179px;
    width: 355px;
-   height: 184px;
+   height: 216px;
    visibility: visible;
    display: inline;
 }
@@ -3268,11 +3346,11 @@ body
 #wb_title_banner_1
 {
    left: 10px;
-   top: 265px;
+   top: 91px;
    width: 355px;
-   height: 72px;
-   visibility: visible;
-   display: inline;
+   height: 270px;
+   visibility: hidden;
+   display: none;
 }
 #wb_title_banner_1
 {
@@ -3369,23 +3447,12 @@ body
 {
    margin: 0 0px 0 50px;
 }
-#wb_Image4
-{
-   left: 74px;
-   top: 86px;
-   width: 189px;
-   height: 153px;
-   visibility: visible;
-   display: inline;
-   margin: 0;
-   padding: 0;
-}
 #wb_Text8
 {
-   left: 10px;
-   top: 590px;
-   width: 355px;
-   height: 72px;
+   left: 106px;
+   top: 694px;
+   width: 165px;
+   height: 16px;
    visibility: visible;
    display: inline;
 }
@@ -3398,18 +3465,41 @@ body
 {
    left: 0px;
    top: 0px;
-   height: 60px;
+   height: 58px;
    visibility: visible;
    display: block;
-   box-shadow: 0px 0px 0px #4F4F4F;
 }
 #lg_navbar
 {
-   left: 0%;
    width: 100%;
 }
 #lg_navbar_Container
 {
-   width: 375px;
+   width: 371px;
+}
+#wb_main_characters
+{
+   left: 16px;
+   top: 403px;
+   width: 344px;
+   height: 280px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+   padding: 0;
+}
+#wb_title_banner_mobile
+{
+   left: 10px;
+   top: 91px;
+   width: 355px;
+   height: 61px;
+   visibility: visible;
+   display: inline;
+}
+#wb_title_banner_mobile
+{
+   margin: 0;
+   padding: 0;
 }
 }

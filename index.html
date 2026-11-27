@@ -28,6 +28,7 @@
 <script src="jquery-3.7.1.min.js"></script>
 <script src="wb.overlay.min.js"></script>
 <script src="wb.drilldownmenu.min.js"></script>
+<script src="wb.stickylayer.min.js"></script>
 <script>
 $(document).ready(function()
 {
@@ -38,6 +39,7 @@ $(document).ready(function()
       $.overlay.toggle($('#OverlayMenu1-overlay'));
       return false;
    });
+   $("#lg_navbar").stickylayer({orientation: 5, position: [0, 0], delay: 0, keepOriginalPos: true});
 });
 </script>
 </head>
@@ -106,17 +108,20 @@ $(document).ready(function()
 </div>
 </main>
 <main id="Banner_1">
+<div id="Banner_1-overlay"></div>
 <div id="Banner_1_Container">
 <div id="wb_Text2" dir="ltr">
-<span style="color:#673A1F;">Ylun Games is a small, independent team founded by childhood friends, driven by a passion for classic games. Our goal is to create unique digital experiences that we enjoy, made with creativity and dedication. Explore our worlds and embark on adventures made with pure passion. Welcome!</span></div>
+<span style="color:#E7DFD0;">Ylun Games is a small, independent team founded by childhood friends, driven by a passion for classic games. Our goal is to create unique digital experiences that we enjoy, made with creativity and dedication. Explore our worlds and embark on adventures made with pure passion. Welcome!</span></div>
 <div id="wb_title_banner_1">
-<span style="color:#FF6347;font-family:Arial;font-size:32px;"><strong>TRYING TO CREATE AMAZING GAMES</strong></span></div>
+<span style="color:#F4EFE5;font-family:'Fraunces 9pt';font-size:53px;"><strong>TRYING TO CREATE AMAZING GAMES</strong></span></div>
 <div id="wb_Image3">
-<img src="images/icon_1.png" id="Image3" alt="" width="60" height="37"></div>
-<div id="wb_Image4">
-<img src="images/icon_heart.png" id="Image4" alt="" width="189" height="153"></div>
+<img src="images/icon_1.png" id="Image3" alt="" width="22" height="13"></div>
 <div id="wb_Text8">
-<span style="color:#F6F6F6;font-family:Arial;font-size:32px;"><strong>DISCOVER<br>OUR GAMES</strong></span></div>
+<span style="color:#FECB31;font-family:Inter;font-size:13px;"><strong>DISCOVER OUR GAMES</strong></span></div>
+<div id="wb_main_characters">
+<img src="images/main_banner_characterpng.png" id="main_characters" alt="" width="683" height="547"></div>
+<div id="wb_title_banner_mobile">
+<span style="color:#F4EFE5;font-family:'Fraunces 9pt';font-size:24px;"><strong>TRYING TO CREATE AMAZING GAMES</strong></span></div>
 </div>
 </main>
 <main id="lg_navbar">

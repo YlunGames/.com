@@ -27,7 +27,17 @@
 <link href="breakinggates.css" rel="stylesheet">
 <script src="jquery-3.7.1.min.js"></script>
 <script src="lightslider.min.js"></script>
+<link rel="stylesheet" href="magnificpopup/magnific-popup.css">
+<script src="magnificpopup/jquery.magnific-popup.min.js"></script>
 <script src="wwb19.min.js"></script>
+<script>
+function displaylightbox(url, options)
+{
+   options.items = { src: url };
+   options.type = 'iframe';
+   $.magnificPopup.open(options);
+}
+</script>
 <script>
 $(document).ready(function()
 {
@@ -87,6 +97,11 @@ $(document).ready(function()
    $(window).scroll(function(event)
    {
       onScrollText3();
+   });
+   $('#YouTube1').magnificPopup(
+   {
+      type: 'iframe',
+      iframe: { patterns: { youtube: { index: 'youtube.com/', id: null, src: '%id%' } } }
    });
    function onScrollHeading4()
    {
@@ -311,7 +326,7 @@ $(document).ready(function()
 <div id="wb_Image2">
 <img src="images/bg_logo.png" id="Image2" alt="" width="386" height="246"></div>
 <div id="wb_Text3">
-<span style="color:#4F4F4F;">Mysterious portals appear everywhere, spreading a mysterious energy that affects all creatures. Find out who is responsible for all this and save the kingdom! Go on an adventure and discover what is hidden behind mysterious portals and powerful energy.</span></div>
+<span style="color:#F5F5F5;">Mysterious portals appear everywhere, spreading a mysterious energy that affects all creatures. Find out who is responsible for all this and save the kingdom! Go on an adventure and discover what is hidden behind mysterious portals and powerful energy.</span></div>
 <div id="RollOver9">
 <a href="https://store.steampowered.com/app/1248550/Breaking_Gates">
 <img class="hover" alt="" src="images/steam_botao2.png" width="193" height="61">
@@ -325,7 +340,7 @@ $(document).ready(function()
 </a>
 </div>
 <div id="wb_YouTube1">
-<iframe id="YouTube1" src="https://www.youtube.com/embed/0qZ6QdVL4Q0?rel=0&amp;modestbranding=1&amp;autohide=0&amp;fs=1" allowfullscreen></iframe>
+<a class="iframe" id="YouTube1" title="" href="https://www.youtube.com/embed/0qZ6QdVL4Q0?rel=0&amp;modestbranding=1&amp;autohide=0&amp;fs=1"><img src="images/bg_vidioplay.png" width="1280" height="720" alt=""></a>
 </div>
 </div>
 </div>
