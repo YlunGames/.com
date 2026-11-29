@@ -28,7 +28,6 @@
 <script src="jquery-3.7.1.min.js"></script>
 <script src="wb.overlay.min.js"></script>
 <script src="wb.drilldownmenu.min.js"></script>
-<script src="wb.stickylayer.min.js"></script>
 <script>
 $(document).ready(function()
 {
@@ -39,7 +38,11 @@ $(document).ready(function()
       $.overlay.toggle($('#OverlayMenu1-overlay'));
       return false;
    });
-   $("#lg_navbar").stickylayer({orientation: 5, position: [0, 0], delay: 0, keepOriginalPos: true});
+   $("a[href*='#lg_navbar']").click(function(event)
+   {
+      event.preventDefault();
+      $('html, body').stop().animate({ scrollTop: $('#lg_navbar').offset().top }, 600, 'linear');
+   });
 });
 </script>
 </head>

@@ -41,9 +41,9 @@ function displaylightbox(url, options)
 <script>
 $(document).ready(function()
 {
-   $('#wb_Heading1').addClass('visibility-hidden');
    $('#wb_Text3').addClass('visibility-hidden');
    $('#wb_Heading4').addClass('visibility-hidden');
+   $('#wb_Text6').addClass('visibility-hidden');
    var sliderSlideShow2 = $('#SlideShow2-gallery').lightSlider(
    {
       controls: false,
@@ -69,20 +69,6 @@ $(document).ready(function()
    $("#SlideShow2_next a").click(function()
    {
       sliderSlideShow2.goToNextSlide();
-   });
-   function onScrollHeading1()
-   {
-      var $obj = $("#wb_Heading1");
-      if (!$obj.hasClass("in-viewport") && $obj.inViewPort(false))
-      {
-         $obj.addClass("in-viewport");
-         AnimateCss('wb_Heading1', 'animate-fade-in-left', 100, 700);
-      }
-   }
-   onScrollHeading1();
-   $(window).scroll(function(event)
-   {
-      onScrollHeading1();
    });
    function onScrollText3()
    {
@@ -116,6 +102,20 @@ $(document).ready(function()
    $(window).scroll(function(event)
    {
       onScrollHeading4();
+   });
+   function onScrollText6()
+   {
+      var $obj = $("#wb_Text6");
+      if (!$obj.hasClass("in-viewport") && $obj.inViewPort(false))
+      {
+         $obj.addClass("in-viewport");
+         AnimateCss('wb_Text6', 'animate-fade-in-left', 150, 500);
+      }
+   }
+   onScrollText6();
+   $(window).scroll(function(event)
+   {
+      onScrollText6();
    });
 });
 </script>
@@ -321,8 +321,6 @@ $(document).ready(function()
 <div id="title">
 <div id="title-overlay"></div>
 <div id="title_Container">
-<div id="wb_Heading1">
-<h1 id="Heading1">SAVE A THREATENED KINGDOM</h1></div>
 <div id="wb_Image2">
 <img src="images/bg_logo.png" id="Image2" alt="" width="386" height="246"></div>
 <div id="wb_Text3">
@@ -342,6 +340,8 @@ $(document).ready(function()
 <div id="wb_YouTube1">
 <a class="iframe" id="YouTube1" title="" href="https://www.youtube.com/embed/0qZ6QdVL4Q0?rel=0&amp;modestbranding=1&amp;autohide=0&amp;fs=1"><img src="images/bg_vidioplay.png" width="1280" height="720" alt=""></a>
 </div>
+<div id="wb_Text6">
+<span style="color:#F5F5F5;"><strong>SAVE A THREATENED KINGDOM</strong></span></div>
 </div>
 </div>
 </body>

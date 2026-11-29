@@ -429,33 +429,6 @@ body
    left: 0;
    background-image: linear-gradient(to right, #000000 0%, rgba(0,0,0,0.00) 100%);
 }
-#wb_Heading1
-{
-   background-color: transparent;
-   background-image: none;
-   border: 0px solid #000000;
-   border-radius: 0px;
-   margin: 0;
-   padding: 0;
-   text-align: left;
-}
-#Heading1
-{
-   color: #FFFFFF;
-   font-family: "Fraunces";
-   font-weight: 600;
-   font-style: normal;
-   font-size: 53px;
-   margin: 0;
-   text-align: left;
-   text-transform: none;
-   text-shadow: 0px 0px 5px rgba(79,79,79,0.50);
-}
-#Heading1 a
-{
-   color: inherit;
-   text-decoration: none;
-}
 #wb_Image2
 {
    vertical-align: top;
@@ -1798,6 +1771,27 @@ body
    background-image: none;
    color: #FFFFFF;
 }
+#wb_Text6 
+{
+   background-color: transparent;
+   background-image: none;
+   border: 0px solid #000000;
+   border-radius: 0px;
+   padding: 0;
+   margin: 0;
+   text-align: left;
+}
+#wb_Text6
+{
+   color: #F5F5F5;
+   font-family: "Fraunces";
+   font-weight: 700;
+   font-size: 53px;
+}
+#wb_Text6 div
+{
+   text-align: left;
+}
 #wb_ThemeableButton1
 {
    position: absolute;
@@ -1901,7 +1895,7 @@ body
    top: 87px;
    width: 386px;
    height: 246px;
-   z-index: 46;
+   z-index: 45;
 }
 #RollOver4
 {
@@ -1978,6 +1972,15 @@ body
    width: 100%;
    height: 1438px;
    z-index: 52;
+}
+#wb_Text6
+{
+   position: absolute;
+   left: 625px;
+   top: 366px;
+   width: 575px;
+   height: 202px;
+   z-index: 50;
 }
 #title
 {
@@ -2149,7 +2152,7 @@ body
    width: 193px;
    height: 61px;
    overflow: hidden;
-   z-index: 48;
+   z-index: 47;
 }
 #wb_Text2
 {
@@ -2167,9 +2170,9 @@ body
    left: 627px;
    top: 585px;
    width: 575px;
-   height: 174px;
+   height: 150px;
    text-align: justify;
-   z-index: 47;
+   z-index: 46;
 }
 #wb_Heading2
 {
@@ -2287,16 +2290,7 @@ body
    width: 193px;
    height: 62px;
    overflow: hidden;
-   z-index: 49;
-}
-#wb_Heading1
-{
-   position: absolute;
-   left: 628px;
-   top: 375px;
-   width: 573px;
-   height: 199px;
-   z-index: 45;
+   z-index: 48;
 }
 #title_Container
 {
@@ -2360,7 +2354,7 @@ body
    top: 114px;
    width: 634px;
    height: 352px;
-   z-index: 50;
+   z-index: 49;
 }
 #Layer1_Container
 {
@@ -2615,45 +2609,6 @@ body
 {
    width: 1280px;
 }
-#wb_Heading1
-{
-   left: 50px;
-   top: 336px;
-   width: 484px;
-   height: 134px;
-   visibility: visible;
-   display: inline;
-   margin: 0;
-   padding: 0;
-   font-size: 53px;
-   font-family: "Fraunces";
-   font-weight: 600;
-   font-style: normal;
-   text-decoration: none;
-}
-#wb_Heading1
-{
-   background-color: transparent;
-   background-image: none;
-   border: 0px solid #000000;
-   border-radius: 0px;
-   text-align: center;
-}
-#Heading1
-{
-   color: #FFFFFF;
-   font-family: "Fraunces";
-   font-weight: 600;
-   font-style: normal;
-   font-size: 53px;
-   text-align: center;
-   text-transform: none;
-   text-shadow: 0px 0px 5px rgba(79,79,79,0.50);
-}
-#Heading1 a
-{
-   color: inherit;
-}
 #wb_Image2
 {
    left: 105px;
@@ -2668,9 +2623,9 @@ body
 #wb_Text3
 {
    left: 50px;
-   top: 451px;
+   top: 482px;
    width: 523px;
-   height: 115px;
+   height: 120px;
    visibility: visible;
    display: inline;
    box-shadow: 0px 0px 0px #4F4F4F;
@@ -3200,6 +3155,23 @@ body
    line-height: 55px;
    padding: 0;
 }
+#wb_Text6
+{
+   left: 50px;
+   top: 330px;
+   width: 513px;
+   height: 108px;
+   visibility: visible;
+   display: inline;
+   box-shadow: 0px 0px 0px #000000;
+}
+#wb_Text6
+{
+   font-size: 43px;
+   margin: 0;
+   padding: 0;
+   text-align: left;
+}
 }
 @media only screen and (min-width: 768px) and (max-width: 1279px)
 {
@@ -3418,45 +3390,6 @@ body
 {
    width: 768px;
 }
-#wb_Heading1
-{
-   left: 50px;
-   top: 669px;
-   width: 668px;
-   height: 100px;
-   visibility: visible;
-   display: inline;
-   margin: 0;
-   padding: 0;
-   font-size: 53px;
-   font-family: "Fraunces";
-   font-weight: 600;
-   font-style: normal;
-   text-decoration: none;
-}
-#wb_Heading1
-{
-   background-color: transparent;
-   background-image: none;
-   border: 0px solid #000000;
-   border-radius: 0px;
-   text-align: center;
-}
-#Heading1
-{
-   color: #FFFFFF;
-   font-family: "Fraunces";
-   font-weight: 600;
-   font-style: normal;
-   font-size: 53px;
-   text-align: center;
-   text-transform: none;
-   text-shadow: 0px 0px 5px rgba(79,79,79,0.50);
-}
-#Heading1 a
-{
-   color: inherit;
-}
 #wb_Image2
 {
    left: 212px;
@@ -3473,7 +3406,7 @@ body
    left: 50px;
    top: 785px;
    width: 668px;
-   height: 96px;
+   height: 100px;
    visibility: visible;
    display: inline;
    box-shadow: 0px 0px 0px #4F4F4F;
@@ -4003,6 +3936,23 @@ body
    line-height: 54px;
    padding: 0;
 }
+#wb_Text6
+{
+   left: 50px;
+   top: 699px;
+   width: 668px;
+   height: 50px;
+   visibility: visible;
+   display: inline;
+   box-shadow: 0px 0px 0px #4F4F4F;
+}
+#wb_Text6
+{
+   font-size: 35px;
+   margin: 0;
+   padding: 0;
+   text-align: center;
+}
 }
 @media only screen and (max-width: 767px)
 {
@@ -4221,49 +4171,10 @@ body
 {
    width: 375px;
 }
-#wb_Heading1
-{
-   left: 10px;
-   top: 520px;
-   width: 355px;
-   height: 127px;
-   visibility: visible;
-   display: inline;
-   margin: 0;
-   padding: 0;
-   font-size: 37px;
-   font-family: "Fraunces";
-   font-weight: 600;
-   font-style: normal;
-   text-decoration: none;
-}
-#wb_Heading1
-{
-   background-color: transparent;
-   background-image: none;
-   border: 0px solid #000000;
-   border-radius: 0px;
-   text-align: center;
-}
-#Heading1
-{
-   color: #FFFFFF;
-   font-family: "Fraunces";
-   font-weight: 600;
-   font-style: normal;
-   font-size: 37px;
-   text-align: center;
-   text-transform: none;
-   text-shadow: 0px 0px 5px rgba(79,79,79,0.50);
-}
-#Heading1 a
-{
-   color: inherit;
-}
 #wb_Image2
 {
    left: 10px;
-   top: 30px;
+   top: 50px;
    width: 312px;
    height: 198px;
    visibility: visible;
@@ -4273,10 +4184,10 @@ body
 }
 #wb_Text3
 {
-   left: 9px;
-   top: 677px;
+   left: 11px;
+   top: 606px;
    width: 355px;
-   height: 192px;
+   height: 225px;
    visibility: visible;
    display: inline;
    box-shadow: 0px 0px 0px #4F4F4F;
@@ -4805,5 +4716,22 @@ body
 {
    line-height: 34px;
    padding: 0;
+}
+#wb_Text6
+{
+   left: 9px;
+   top: 509px;
+   width: 355px;
+   height: 62px;
+   visibility: visible;
+   display: inline;
+   box-shadow: 0px 0px 0px #4F4F4F;
+}
+#wb_Text6
+{
+   font-size: 21px;
+   margin: 0;
+   padding: 0;
+   text-align: center;
 }
 }
