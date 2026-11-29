@@ -1792,6 +1792,712 @@ body
 {
    text-align: left;
 }
+#lg_navbar
+{
+   background-color: rgba(109,98,63,0.97);
+   background-image: none;
+   border: 1px solid rgba(244,239,229,0.06);
+   border-radius: 0px;
+   box-shadow: 0px 0px 18px rgba(79,79,79,0.08);
+}
+#wb_Image1
+{
+   vertical-align: top;
+}
+#Image1
+{
+   border: 0px solid #000000;
+   border-radius: 0px;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_CssMenu1
+{
+   border: 0px solid #C0C0C0;
+   border-radius: 0px;
+   background-color: transparent;
+   margin: 0;
+   text-align: center;
+}
+#wb_CssMenu1 ul
+{
+   list-style-type: none;
+   margin: 0;
+   padding: 0;
+   position: relative;
+   display: inline-block;
+}
+#wb_CssMenu1 li
+{
+   float: left;
+   margin: 0;
+   padding: 0px 4px 0px 0px;
+   width: 120px;
+}
+#wb_CssMenu1 a
+{
+   display: block;
+   float: left;
+   color: #F4EFE5;
+   border: 0px solid #CCCCCC;
+   border-radius: 0px;
+   background-color: rgba(255,255,255,0.00);
+   background-image: none;
+   font-family: Inter;
+   font-weight: bold;
+   font-size: 19px;
+   font-style: normal;
+   text-decoration: none;
+   text-transform: none;
+   text-align: center;
+   vertical-align: middle;
+}
+#wb_CssMenu1 > ul > li > a
+{
+   width: 110px;
+   height: 28px;
+   padding: 0 5px 0px 5px;
+   line-height: 28px;
+}
+#wb_CssMenu1 li:hover a, #wb_CssMenu1 a:hover, #wb_CssMenu1 .active
+{
+   color: #FECC30;
+   border: 0px solid #000000;
+   background-color: rgba(153,67,30,0.00);
+   background-image: none;
+}
+#wb_CssMenu1 li.firstmain
+{
+   padding-left: 0px;
+}
+#wb_CssMenu1 li.lastmain
+{
+   padding-right: 0px;
+}
+#wb_CssMenu1 li:hover, #wb_CssMenu1 li a:hover
+{
+   position: relative;
+}
+#wb_CssMenu1 a.withsubmenu
+{
+   padding: 0 5px 0 5px;
+   background-image: none;
+}
+#wb_CssMenu1 li:hover a.withsubmenu, #wb_CssMenu1 a.withsubmenu:hover
+{
+   background-image: none;
+}
+#wb_CssMenu1 ul ul
+{
+   position: absolute;
+   left: 0;
+   top: 0;
+   visibility: hidden;
+   width: 540px;
+   height: auto;
+   border: none;
+   background-color: transparent;
+}
+#wb_CssMenu1 ul :hover ul
+{
+   left: -20px;
+   top: 28px;
+   padding-top: 0px;
+   visibility: visible;
+}
+#wb_CssMenu1 .firstmain:hover ul
+{
+   left: -20px;
+}
+#wb_CssMenu1 li li
+{
+   width: 500px;
+   padding: 0 20px 0px 20px;
+   border: 0px solid #C0C0C0;
+   border-width: 0 0px;
+}
+#wb_CssMenu1 li li.firstitem
+{
+   border-top: 0px #C0C0C0 solid;
+}
+#wb_CssMenu1 li li.lastitem
+{
+   border-bottom: 0px #C0C0C0 solid;
+}
+#wb_CssMenu1 li li.lastitem
+{
+   padding-bottom: 20px;
+}
+#wb_CssMenu1 ul ul a, #wb_CssMenu1 ul :hover ul a
+{
+   float: none;
+   margin: 0;
+   width: 490px;
+   height: auto;
+   white-space: normal;
+   padding: 10px 5px 9px 5px;
+   background-color: rgba(132,78,40,0.80);
+   background-image: none;
+   border: 0px solid #CCCCCC;
+   color: #FFFFFF;
+   font-family: Inter;
+   font-weight: normal;
+   font-size: 21px;
+   font-style: italic;
+   line-height: 21px;
+   text-align: center;
+   text-decoration: none;
+   text-transform: none;
+}
+#wb_CssMenu1 ul :hover ul .firstitem a
+{
+   margin-top: 20px;
+}
+#wb_CssMenu1 ul ul :hover a, #wb_CssMenu1 ul ul a:hover, #wb_CssMenu1 ul ul a.active, #wb_CssMenu1 ul ul a.active, #wb_CssMenu1 ul ul :hover ul :hover a, #wb_CssMenu1 ul ul :hover ul a:hover, #wb_CssMenu1 ul ul a.active, #wb_CssMenu1 ul ul :hover ul a.active
+{
+   background-color: #DAA520;
+   background-image: none;
+   border: 0px solid #645600;
+   color: #FECB31;
+}
+#wb_CssMenu1 br
+{
+   clear: both;
+   font-size: 1px;
+   height: 0;
+   line-height: 0;
+}
+#CssMenu1 li i
+{
+   font-size: 19px;
+   margin-right: 5px;
+   width: 21px;
+}
+@media all and (max-width:320px) 
+{
+#wb_CssMenu1 ul
+{
+   width: 100%;
+}
+#wb_CssMenu1 li
+{
+   padding: 0 0px 4px 0px !important;
+   width: 100% !important;
+}
+#wb_CssMenu1 a
+{
+   box-sizing: border-box;
+   float: none !important;
+   width: 100% !important;
+}
+#wb_CssMenu1 a.withsubmenu
+{
+   width: 100% !important;
+}
+
+}
+#wb_OverlayMenu1
+{
+   margin: 0;
+}
+#OverlayMenu1
+{
+   background-color: #424242;
+   background-image: none;
+   border: 0px solid #424242;
+   border-radius: 0px;
+}
+#OverlayMenu1:hover
+{
+   background-color: #CCCCCC;
+   background-image: none;
+   border-color: #424242;
+}
+#OverlayMenu1
+{
+   display: block;
+   width: 56px;
+   height: 49px;
+   position: absolute;
+   overflow: hidden;
+}
+#OverlayMenu1 .line
+{
+   width: 32px;
+   height: 6px;
+   background: #FFFFFF;
+   display: block;
+   margin: 6px auto;
+   transition: all 0.3s ease-in-out;
+}
+#OverlayMenu1:hover .line
+{
+   background: #424242;
+}
+#OverlayMenu1 .line:first-child
+{
+   margin-top: 8px;
+}
+#OverlayMenu1-close
+{
+   background: transparent;
+   font-size: 10px;
+   height: 2.8em; 
+   outline: none;
+   position: absolute;
+   right: 10px;
+   text-align: left;
+   top: 10px;
+   width: 3em; 
+}
+#OverlayMenu1-close:before, #OverlayMenu1-close:after
+{
+   background: #FFFFFF;
+   content: "";
+   display: block;
+   height: 0.6em;
+   left: 0;
+   opacity: 1;
+   position: absolute;
+   top: 0;
+   width: 100%;
+}
+#OverlayMenu1-close span
+{
+   background: #FFFFFF;
+   height: 0.6em;
+   margin-top: -0.3em;
+   position: absolute;
+   top: 50%;
+   transform-origin: 50% 50%;
+   width: 100%;
+}
+#OverlayMenu1-close span::after
+{
+   background: #FFFFFF;
+   content: "";
+   display: block;
+   height: 0.6em;
+   position: absolute;
+   transform-origin: 50% 50%;
+   width: 100%;
+}
+#OverlayMenu1-close:before
+{
+   margin-top: -0.3em;
+   opacity: 0;
+   top: 50%;
+}
+#OverlayMenu1-close:after
+{
+   bottom: 50%;
+   opacity: 0;
+}
+#OverlayMenu1-close span
+{
+   background: #FFFFFF;
+   transform: rotate(-45deg);
+}
+#OverlayMenu1-close span:after
+{
+   background: #FFFFFF;
+   transform: rotate(-90deg);
+}
+#OverlayMenu1-overlay
+{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   height: 100%;
+   left: 0;
+   overflow-y: auto;
+   position: fixed;
+   top: 0;
+   width: 100%;
+   z-index: -1;
+   background-color: rgba(122,122,122,0.87);
+}
+#OverlayMenu1-overlay ul
+{
+   font-family: Arial;
+   font-weight: normal;
+   font-style: normal;
+   font-size: 19px;
+   text-decoration: none;
+   text-transform: none;
+   list-style: none;
+   margin: 0;
+   padding: 0;
+}
+.OverlayMenu1
+{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: row;
+   width: 100%;
+   max-width: 970px;
+}
+.OverlayMenu1 a
+{
+   text-decoration: none;
+}
+.OverlayMenu1 ul
+{
+   list-style: none;
+   padding: 0;
+   text-align: center;
+}
+.OverlayMenu1 li
+{
+   position: relative;
+}
+.OverlayMenu1 li a
+{
+   display: block;
+   position: relative;
+   padding: 10px 15px 10px 15px;
+   color: #FFFFFF;
+   outline: none;
+}
+.OverlayMenu1 li a:hover
+{
+   color: #424242;
+   background-color: #CCCCCC;
+}
+#OverlayMenu1-overlay
+{
+   opacity: 0;
+   visibility: hidden;
+   transition: opacity 400ms, visibility 0s 400ms;
+}
+#OverlayMenu1-overlay.show
+{
+   opacity: 1;
+   visibility: visible;
+   transition: opacity 400ms;
+}
+#OverlayMenu1-overlay ul li a
+{
+   opacity: 0;
+   transform: translateX(100px) translateZ(-1000px);
+   transition: transform 400ms, opacity 400ms;
+}
+#OverlayMenu1-overlay.show ul li a
+{
+   opacity: 1;
+   transform: translateX(0) translateZ(0);
+}
+#OverlayMenu1-overlay.show ul li:nth-child(2) a
+{
+   transition-delay: 50ms;
+}
+.OverlayMenu1 li.drilldown-back > a 
+{
+   padding-left: 40px;
+   background: rgba(0,0,0,0.1);
+}
+.OverlayMenu1 li.drilldown-back > a:hover
+{
+   background-color: #CCCCCC;
+}
+.OverlayMenu1 li.drilldown-back a:after,
+.OverlayMenu1 li > a:not(:only-child):after
+{
+   position: absolute;
+   top: 50%;
+   transform: translateY(-50%);
+   display: inline-block;
+   width: 0;
+   height: 0;
+   margin-left: 9px;
+   border-left: 9px solid #FFFFFF;
+   border-top: 7px solid transparent;
+   border-bottom: 7px solid transparent;
+   border-right: 0 dotted;
+   content: " ";
+}
+.OverlayMenu1 li.drilldown-back a:after
+{
+   left: 9px;
+   color: #FFFFFF;
+   transform: translateY(-50%) rotate(180deg);
+}
+.OverlayMenu1 li.drilldown-back a:hover:after,
+.OverlayMenu1 li > a:not(:only-child):hover:after
+{
+   border-left-color: #424242;
+}
+.OverlayMenu1 li > a:after
+{
+   color: rgba(0,0,0,0.15);
+   right: 10px;
+}
+.OverlayMenu1 .drilldown-menu 
+{
+   margin: 0;
+   width: 100%;
+}
+.OverlayMenu1 li .drilldown-submenu 
+{
+   display: none;
+}
+.drilldown-menu.drilldown-subview li,
+.drilldown-menu.drilldown-subview li.drilldown-subviewopen > a,
+.drilldown-menu.drilldown-subview li.drilldown-subview > a 
+{
+   display: none;
+}
+.drilldown-menu.drilldown-subview li.drilldown-subview,
+.drilldown-menu.drilldown-subview li.drilldown-subview .drilldown-submenu,
+.drilldown-menu.drilldown-subview li.drilldown-subviewopen,
+.drilldown-menu.drilldown-subview li.drilldown-subviewopen > .drilldown-submenu,
+.drilldown-menu.drilldown-subview li.drilldown-subviewopen > .drilldown-submenu > li 
+{
+   display: block;
+}
+.OverlayMenu1 > .drilldown-submenu
+{
+   left: 0;
+   margin: 0;
+   position: absolute;
+   top: 50px;
+   width: 100%;
+}
+#OverlayMenu1-overlay .overlay-icon
+{
+   margin: 0 10px 0 0 ;
+}
+#OverlayMenu1-social
+{
+   padding: 40px 0 0 0;
+}
+#OverlayMenu1-social .social-icon 
+{
+   border-radius: 50%;
+   background-color: #FFFFFF;
+   color: #7A7A7A;
+   display: inline-block;
+   font-size: 19px;
+   margin: 0 .5em;
+   padding: 7px;
+   transition: all .2s linear 0s;
+   width: 19px;
+}
+#OverlayMenu1-social .social-icon:hover 
+{
+   background-color: #424242;
+   color: #CCCCCC;
+}
+.OverlayMenu1-effect
+{
+   transition: all 500ms linear;
+}
+#RollOver5
+{
+   border: 0px solid #000000;
+   border-radius: 0px;
+   margin: 0;
+}
+#RollOver5 a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#RollOver5 a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#RollOver5 span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#RollOver5 .hover
+{
+   visibility: hidden;
+}
+#RollOver5:hover .hover
+{
+   visibility: visible;
+}
+#RollOver5:hover span
+{
+   visibility: hidden;
+}
+#RollOver5 img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#RollOver6
+{
+   border: 0px solid #000000;
+   border-radius: 0px;
+   margin: 0;
+}
+#RollOver6 a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#RollOver6 a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#RollOver6 span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#RollOver6 .hover
+{
+   visibility: hidden;
+}
+#RollOver6:hover .hover
+{
+   visibility: visible;
+}
+#RollOver6:hover span
+{
+   visibility: hidden;
+}
+#RollOver6 img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#RollOver7
+{
+   border: 0px solid #000000;
+   border-radius: 0px;
+   margin: 0;
+}
+#RollOver7 a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#RollOver7 a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#RollOver7 span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#RollOver7 .hover
+{
+   visibility: hidden;
+}
+#RollOver7:hover .hover
+{
+   visibility: visible;
+}
+#RollOver7:hover span
+{
+   visibility: hidden;
+}
+#RollOver7 img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#RollOver8
+{
+   border: 0px solid #000000;
+   border-radius: 0px;
+   margin: 0;
+}
+#RollOver8 a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#RollOver8 a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#RollOver8 span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#RollOver8 .hover
+{
+   visibility: hidden;
+}
+#RollOver8:hover .hover
+{
+   visibility: visible;
+}
+#RollOver8:hover span
+{
+   visibility: hidden;
+}
+#RollOver8 img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_CssMenu1
+{
+   position: absolute;
+   left: 1257px;
+   top: 22px;
+   width: 620px;
+   height: 39px;
+   z-index: 52;
+}
 #wb_ThemeableButton1
 {
    position: absolute;
@@ -1838,7 +2544,17 @@ body
    top: 4138px;
    width: 100%;
    height: 408px;
-   z-index: 51;
+   z-index: 58;
+}
+#RollOver6
+{
+   position: absolute;
+   left: 2033px;
+   top: 24px;
+   width: 28px;
+   height: 28px;
+   overflow: hidden;
+   z-index: 55;
 }
 #jp_insta
 {
@@ -1867,6 +2583,35 @@ body
    margin-left: auto;
    margin-right: auto;
    text-align: left;
+}
+#RollOver7
+{
+   position: absolute;
+   left: 1940px;
+   top: 24px;
+   width: 28px;
+   height: 28px;
+   overflow: hidden;
+   z-index: 56;
+}
+#wb_OverlayMenu1
+{
+   position: absolute;
+   left: 499px;
+   top: 5px;
+   width: 56px;
+   height: 49px;
+   visibility: hidden;
+   z-index: 53;
+}
+#wb_Image1
+{
+   position: absolute;
+   left: 627px;
+   top: 11px;
+   width: 209px;
+   height: 36px;
+   z-index: 51;
 }
 #cassio_inst
 {
@@ -1935,6 +2680,16 @@ body
    text-align: center;
    z-index: 0;
 }
+#RollOver5
+{
+   position: absolute;
+   left: 1894px;
+   top: 24px;
+   width: 28px;
+   height: 28px;
+   overflow: hidden;
+   z-index: 54;
+}
 #SlideShow2
 {
    position: absolute;
@@ -1971,7 +2726,7 @@ body
    top: 2705px;
    width: 100%;
    height: 1438px;
-   z-index: 52;
+   z-index: 59;
 }
 #wb_Text6
 {
@@ -1990,7 +2745,7 @@ body
    top: 0px;
    width: 100%;
    height: 848px;
-   z-index: 55;
+   z-index: 62;
 }
 #SlideShow2_back
 {
@@ -2074,6 +2829,14 @@ body
    height: 49px;
    z-index: 28;
 }
+#lg_navbar_Container
+{
+   width: 2696px;
+   position: relative;
+   margin-left: auto;
+   margin-right: auto;
+   text-align: left;
+}
 #miguel_insta
 {
    position: absolute;
@@ -2093,6 +2856,16 @@ body
    height: 34px;
    overflow: hidden;
    z-index: 17;
+}
+#RollOver8
+{
+   position: absolute;
+   left: 1986px;
+   top: 25px;
+   width: 28px;
+   height: 28px;
+   overflow: hidden;
+   z-index: 57;
 }
 #SlideShow2_next
 {
@@ -2163,6 +2936,16 @@ body
    height: 23px;
    text-align: center;
    z-index: 1;
+}
+#lg_navbar
+{
+   position: absolute;
+   text-align: center;
+   left: 0%;
+   top: 0px;
+   width: 99.9259%;
+   height: 72px;
+   z-index: 63;
 }
 #wb_Text3
 {
@@ -2260,7 +3043,7 @@ body
    top: 848px;
    width: 100%;
    height: 1323px;
-   z-index: 54;
+   z-index: 61;
 }
 #miguel_email
 {
@@ -2308,7 +3091,7 @@ body
    top: 2169px;
    width: 100%;
    height: 548px;
-   z-index: 53;
+   z-index: 60;
 }
 #wb_adriano_title
 {
@@ -3172,6 +3955,204 @@ body
    padding: 0;
    text-align: left;
 }
+#lg_navbar
+{
+   left: 0px;
+   top: 0px;
+   height: 72px;
+   visibility: visible;
+   display: block;
+}
+#lg_navbar
+{
+   left: 0%;
+   width: 100%;
+}
+#lg_navbar_Container
+{
+   width: 1276px;
+}
+#wb_Image1
+{
+   left: 18px;
+   top: 11px;
+   width: 209px;
+   height: 36px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+   padding: 0;
+}
+#wb_CssMenu1
+{
+   left: 409px;
+   top: 18px;
+   width: 620px;
+   height: 39px;
+   visibility: visible;
+   display: block;
+   margin: 0;
+   text-align: center;
+}
+#wb_CssMenu1 li
+{
+   width: 120px;
+}
+#wb_CssMenu1 a
+{
+   color: #F4EFE5;
+   border: 0px solid #CCCCCC;
+   border-radius: 0px;
+   background-color: rgba(255,255,255,0.00);
+   background-image: none;
+   font-family: Inter;
+   font-weight: bold;
+   font-size: 19px;
+   font-style: normal;
+   text-decoration: none;
+   text-transform: none;
+   text-align: center;
+}
+#wb_CssMenu1 > ul > li > a
+{
+   width: 110px;
+   height: 28px;
+   padding: 0 5px 0px 5px;
+   line-height: 28px;
+}
+#wb_CssMenu1 li:hover a, #wb_CssMenu1 a:hover, #wb_CssMenu1 .active
+{
+   color: #FECC30;
+   border: 0px solid #000000;
+   background-color: rgba(153,67,30,0.00);
+   background-image: none;
+}
+#wb_CssMenu1 a.withsubmenu
+{
+   padding: 0 5px 0 5px;
+}
+#wb_CssMenu1 ul :hover ul
+{
+   left: -20px;
+   top: 28px;
+   padding-top: 0px;
+   visibility: visible;
+}
+#wb_CssMenu1 .firstmain:hover ul
+{
+   left: -20px;
+}
+#wb_CssMenu1 li li
+{
+   width: 500px;
+}
+#wb_CssMenu1 ul ul a, #wb_CssMenu1 ul :hover ul a
+{
+   width: 490px;
+   padding: 10px 5px 9px 5px;
+   background-color: rgba(132,78,40,0.80);
+   border: 0px solid #CCCCCC;
+   color: #FFFFFF;
+   font-family: Inter;
+   font-weight: normal;
+   font-size: 21px;
+   font-style: italic;
+   line-height: 21px;
+   text-decoration: none;
+   text-transform: none;
+}
+#wb_CssMenu1 ul ul :hover a, #wb_CssMenu1 ul ul a:hover, #wb_CssMenu1 ul ul a.active, #wb_CssMenu1 ul ul a.active, #wb_CssMenu1 ul ul :hover ul :hover a, #wb_CssMenu1 ul ul :hover ul a:hover, #wb_CssMenu1 ul ul a.active, #wb_CssMenu1 ul ul :hover ul a.active
+{
+   background-color: #DAA520;
+   border: 0px solid #645600;
+   color: #FECB31;
+}
+#wb_CssMenu1 li
+{
+   padding: 0px 4px 0px 0px;
+}
+#wb_OverlayMenu1
+{
+   left: 499px;
+   top: 5px;
+   width: 56px;
+   height: 49px;
+   visibility: hidden;
+   display: none;
+   margin: 0;
+}
+#OverlayMenu1
+{
+   background-color: #424242;
+   background-image: none;
+   border: 0px solid #424242;
+   border-radius: 0px;
+   width: 56px;
+   height: 49px;
+}
+#OverlayMenu1:hover
+{
+   background-color: #CCCCCC;
+   background-image: none;
+   border-color: #424242;
+}
+#OverlayMenu1 .line
+{
+   background: #FFFFFF;
+}
+#OverlayMenu1:hover .line
+{
+   background: #424242;
+}
+#OverlayMenu1 .line
+{
+   top: 4px;
+}
+#OverlayMenu1 .line:first-child
+{
+   margin-top: 8px;
+}
+#OverlayMenu1-overlay ul
+{
+   font-size: 19px;
+   text-align: center;
+}
+#RollOver5
+{
+   left: 1086px;
+   top: 21px;
+   width: 28px;
+   height: 28px;
+   visibility: visible;
+   display: inline;
+}
+#RollOver6
+{
+   left: 1225px;
+   top: 22px;
+   width: 28px;
+   height: 28px;
+   visibility: visible;
+   display: inline;
+}
+#RollOver7
+{
+   left: 1132px;
+   top: 20px;
+   width: 28px;
+   height: 28px;
+   visibility: visible;
+   display: inline;
+}
+#RollOver8
+{
+   left: 1178px;
+   top: 21px;
+   width: 28px;
+   height: 28px;
+   visibility: visible;
+   display: inline;
+}
 }
 @media only screen and (min-width: 768px) and (max-width: 1279px)
 {
@@ -3953,6 +4934,204 @@ body
    padding: 0;
    text-align: center;
 }
+#lg_navbar
+{
+   left: 0px;
+   top: 0px;
+   height: 58px;
+   visibility: visible;
+   display: block;
+}
+#lg_navbar
+{
+   left: 0%;
+   width: 100%;
+}
+#lg_navbar_Container
+{
+   width: 764px;
+}
+#wb_Image1
+{
+   left: 52px;
+   top: 9px;
+   width: 209px;
+   height: 36px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+   padding: 0;
+}
+#wb_CssMenu1
+{
+   left: -1px;
+   top: 14px;
+   width: 470px;
+   height: 39px;
+   visibility: hidden;
+   display: none;
+   margin: 0;
+   text-align: center;
+}
+#wb_CssMenu1 li
+{
+   width: 120px;
+}
+#wb_CssMenu1 a
+{
+   color: #FFFFFF;
+   border: 0px solid #CCCCCC;
+   border-radius: 0px;
+   background-color: rgba(255,255,255,0.00);
+   background-image: none;
+   font-family: Arial;
+   font-weight: bold;
+   font-size: 21px;
+   font-style: normal;
+   text-decoration: none;
+   text-transform: none;
+   text-align: center;
+}
+#wb_CssMenu1 > ul > li > a
+{
+   width: 110px;
+   height: 28px;
+   padding: 0 5px 0px 5px;
+   line-height: 28px;
+}
+#wb_CssMenu1 li:hover a, #wb_CssMenu1 a:hover, #wb_CssMenu1 .active
+{
+   color: #FECC30;
+   border: 0px solid #000000;
+   background-color: rgba(153,67,30,0.00);
+   background-image: none;
+}
+#wb_CssMenu1 a.withsubmenu
+{
+   padding: 0 5px 0 5px;
+}
+#wb_CssMenu1 ul :hover ul
+{
+   left: -20px;
+   top: 28px;
+   padding-top: 0px;
+   visibility: visible;
+}
+#wb_CssMenu1 .firstmain:hover ul
+{
+   left: -20px;
+}
+#wb_CssMenu1 li li
+{
+   width: 500px;
+}
+#wb_CssMenu1 ul ul a, #wb_CssMenu1 ul :hover ul a
+{
+   width: 490px;
+   padding: 10px 5px 9px 5px;
+   background-color: rgba(132,78,40,0.80);
+   border: 0px solid #CCCCCC;
+   color: #FFFFFF;
+   font-family: Arial;
+   font-weight: normal;
+   font-size: 21px;
+   font-style: italic;
+   line-height: 21px;
+   text-decoration: none;
+   text-transform: none;
+}
+#wb_CssMenu1 ul ul :hover a, #wb_CssMenu1 ul ul a:hover, #wb_CssMenu1 ul ul a.active, #wb_CssMenu1 ul ul a.active, #wb_CssMenu1 ul ul :hover ul :hover a, #wb_CssMenu1 ul ul :hover ul a:hover, #wb_CssMenu1 ul ul a.active, #wb_CssMenu1 ul ul :hover ul a.active
+{
+   background-color: #DAA520;
+   border: 0px solid #645600;
+   color: #FECB31;
+}
+#wb_CssMenu1 li
+{
+   padding: 0px 4px 0px 0px;
+}
+#wb_OverlayMenu1
+{
+   left: 671px;
+   top: 5px;
+   width: 56px;
+   height: 49px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#OverlayMenu1
+{
+   background-color: rgba(66,66,66,0.00);
+   background-image: none;
+   border: 0px solid #424242;
+   border-radius: 0px;
+   width: 56px;
+   height: 49px;
+}
+#OverlayMenu1:hover
+{
+   background-color: rgba(254,203,49,0.00);
+   background-image: none;
+   border-color: #424242;
+}
+#OverlayMenu1 .line
+{
+   background: #FFFFFF;
+}
+#OverlayMenu1:hover .line
+{
+   background: #424242;
+}
+#OverlayMenu1 .line
+{
+   top: 4px;
+}
+#OverlayMenu1 .line:first-child
+{
+   margin-top: 8px;
+}
+#OverlayMenu1-overlay ul
+{
+   font-size: 19px;
+   text-align: center;
+}
+#RollOver5
+{
+   left: 9px;
+   top: 9px;
+   width: 33px;
+   height: 34px;
+   visibility: hidden;
+   display: none;
+}
+#RollOver6
+{
+   left: 9px;
+   top: 9px;
+   width: 33px;
+   height: 34px;
+   visibility: hidden;
+   display: none;
+}
+#RollOver7
+{
+   left: 9px;
+   top: 9px;
+   width: 33px;
+   height: 34px;
+   visibility: hidden;
+   display: none;
+}
+#RollOver8
+{
+   left: 9px;
+   top: 9px;
+   width: 33px;
+   height: 34px;
+   visibility: hidden;
+   display: none;
+}
 }
 @media only screen and (max-width: 767px)
 {
@@ -4733,5 +5912,203 @@ body
    margin: 0;
    padding: 0;
    text-align: center;
+}
+#lg_navbar
+{
+   left: 0px;
+   top: 0px;
+   height: 58px;
+   visibility: visible;
+   display: block;
+}
+#lg_navbar
+{
+   left: 0%;
+   width: 100%;
+}
+#lg_navbar_Container
+{
+   width: 371px;
+}
+#wb_Image1
+{
+   left: 9px;
+   top: 11px;
+   width: 209px;
+   height: 36px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+   padding: 0;
+}
+#wb_CssMenu1
+{
+   left: -1px;
+   top: 14px;
+   width: 329px;
+   height: 39px;
+   visibility: hidden;
+   display: none;
+   margin: 0;
+   text-align: center;
+}
+#wb_CssMenu1 li
+{
+   width: 20px;
+}
+#wb_CssMenu1 a
+{
+   color: #FFFFFF;
+   border: 0px solid #CCCCCC;
+   border-radius: 0px;
+   background-color: rgba(255,255,255,0.00);
+   background-image: none;
+   font-family: Arial;
+   font-weight: bold;
+   font-size: 21px;
+   font-style: normal;
+   text-decoration: none;
+   text-transform: none;
+   text-align: center;
+}
+#wb_CssMenu1 > ul > li > a
+{
+   width: 10px;
+   height: 28px;
+   padding: 0 5px 0px 5px;
+   line-height: 28px;
+}
+#wb_CssMenu1 li:hover a, #wb_CssMenu1 a:hover, #wb_CssMenu1 .active
+{
+   color: #FECC30;
+   border: 0px solid #000000;
+   background-color: rgba(153,67,30,0.00);
+   background-image: none;
+}
+#wb_CssMenu1 a.withsubmenu
+{
+   padding: 0 5px 0 5px;
+}
+#wb_CssMenu1 ul :hover ul
+{
+   left: -20px;
+   top: 28px;
+   padding-top: 0px;
+   visibility: visible;
+}
+#wb_CssMenu1 .firstmain:hover ul
+{
+   left: -20px;
+}
+#wb_CssMenu1 li li
+{
+   width: 170px;
+}
+#wb_CssMenu1 ul ul a, #wb_CssMenu1 ul :hover ul a
+{
+   width: 160px;
+   padding: 100px 5px 99px 5px;
+   background-color: rgba(132,78,40,0.80);
+   border: 0px solid #CCCCCC;
+   color: #FFFFFF;
+   font-family: Arial;
+   font-weight: normal;
+   font-size: 21px;
+   font-style: italic;
+   line-height: 21px;
+   text-decoration: none;
+   text-transform: none;
+}
+#wb_CssMenu1 ul ul :hover a, #wb_CssMenu1 ul ul a:hover, #wb_CssMenu1 ul ul a.active, #wb_CssMenu1 ul ul a.active, #wb_CssMenu1 ul ul :hover ul :hover a, #wb_CssMenu1 ul ul :hover ul a:hover, #wb_CssMenu1 ul ul a.active, #wb_CssMenu1 ul ul :hover ul a.active
+{
+   background-color: #DAA520;
+   border: 0px solid #645600;
+   color: #FECB31;
+}
+#wb_CssMenu1 li
+{
+   padding: 0px 4px 0px 0px;
+}
+#wb_OverlayMenu1
+{
+   left: 316px;
+   top: 5px;
+   width: 56px;
+   height: 49px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#OverlayMenu1
+{
+   background-color: rgba(66,66,66,0.00);
+   background-image: none;
+   border: 0px solid #424242;
+   border-radius: 0px;
+   width: 56px;
+   height: 49px;
+}
+#OverlayMenu1:hover
+{
+   background-color: rgba(254,203,49,0.00);
+   background-image: none;
+   border-color: #424242;
+}
+#OverlayMenu1 .line
+{
+   background: #FFFFFF;
+}
+#OverlayMenu1:hover .line
+{
+   background: #424242;
+}
+#OverlayMenu1 .line
+{
+   top: 4px;
+}
+#OverlayMenu1 .line:first-child
+{
+   margin-top: 8px;
+}
+#OverlayMenu1-overlay ul
+{
+   font-size: 19px;
+   text-align: center;
+}
+#RollOver5
+{
+   left: 9px;
+   top: 9px;
+   width: 33px;
+   height: 34px;
+   visibility: hidden;
+   display: none;
+}
+#RollOver6
+{
+   left: 9px;
+   top: 9px;
+   width: 33px;
+   height: 34px;
+   visibility: hidden;
+   display: none;
+}
+#RollOver7
+{
+   left: 9px;
+   top: 9px;
+   width: 33px;
+   height: 34px;
+   visibility: hidden;
+   display: none;
+}
+#RollOver8
+{
+   left: 9px;
+   top: 9px;
+   width: 33px;
+   height: 34px;
+   visibility: hidden;
+   display: none;
 }
 }

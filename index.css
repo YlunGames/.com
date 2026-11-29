@@ -9,65 +9,6 @@ body
    margin: 0;
    padding: 0;
 }
-#lg_rodape
-{
-   background-color: transparent;
-   background-image: url('images/ylun_back.png');
-   background-repeat: repeat;
-   background-position: center bottom;
-   border-radius: 0px;
-}
-#lg_rodape-overlay
-{
-   position: absolute;
-   top: 0;
-   right: 0;
-   bottom: 0;
-   left: 0;
-   background-image: linear-gradient(315deg, rgba(132,78,40,0.00) 0%, #844E28 100%);
-}
-#dhl_banner
-{
-   background-clip: padding-box;
-   background-color: transparent;
-   background-image: url('images/dhl_fundo.png');
-   background-repeat: no-repeat;
-   background-position: center center;
-   background-attachment: scroll;
-   background-size: cover;
-   border-radius: 0px;
-   box-shadow: 0px 10px 10px rgba(79,79,79,0.20);
-}
-#dhl_banner-overlay
-{
-   position: absolute;
-   top: 0;
-   right: 0;
-   bottom: 0;
-   left: 0;
-   background-image: linear-gradient(to top, #F4A460 0%, rgba(244,164,96,0.00) 100%);
-}
-#bg_banner
-{
-   background-clip: padding-box;
-   background-color: transparent;
-   background-image: url('images/bg_home_banner.png');
-   background-repeat: no-repeat;
-   background-position: center center;
-   background-attachment: scroll;
-   background-size: cover;
-   border-radius: 0px;
-   box-shadow: 0px 10px 10px rgba(79,79,79,0.20);
-}
-#bg_banner-overlay
-{
-   position: absolute;
-   top: 0;
-   right: 0;
-   bottom: 0;
-   left: 0;
-   background-image: linear-gradient(to top, #4F4F4F 0%, rgba(79,79,79,0.00) 100%);
-}
 #wb_Image1
 {
    vertical-align: top;
@@ -993,26 +934,6 @@ body
    background-image: none;
    color: #FFFFFF;
 }
-#Banner_1
-{
-   background-color: transparent;
-   background-image: url('images/ylun_back.png');
-   background-repeat: no-repeat;
-   background-position: center center;
-   background-attachment: scroll;
-   background-size: cover;
-   border-radius: 0px;
-   box-shadow: 0px 10px 10px rgba(79,79,79,0.20);
-}
-#Banner_1-overlay
-{
-   position: absolute;
-   top: 0;
-   right: 0;
-   bottom: 0;
-   left: 0;
-   background-image: linear-gradient(to right, #000000 0%, rgba(0,0,0,0.00) 100%);
-}
 #wb_Image3
 {
    vertical-align: top;
@@ -1350,14 +1271,6 @@ body
 {
    text-align: left;
 }
-#lg_navbar
-{
-   background-color: rgba(109,98,63,0.97);
-   background-image: none;
-   border: 1px solid rgba(244,239,229,0.06);
-   border-radius: 0px;
-   box-shadow: 0px 0px 18px rgba(79,79,79,0.08);
-}
 #wb_main_characters
 {
    vertical-align: top;
@@ -1398,6 +1311,93 @@ body
 #wb_title_banner_mobile div
 {
    text-align: left;
+}
+#lg_rodape
+{
+   background-color: transparent;
+   background-image: url('images/ylun_back.png');
+   background-repeat: repeat;
+   background-position: center bottom;
+   border-radius: 0px;
+}
+#lg_rodape-overlay
+{
+   position: absolute;
+   top: 0;
+   right: 0;
+   bottom: 0;
+   left: 0;
+   background-image: linear-gradient(315deg, rgba(132,78,40,0.00) 0%, #844E28 100%);
+}
+#dhl_banner
+{
+   background-clip: padding-box;
+   background-color: transparent;
+   background-image: url('images/dhl_home_banner.png');
+   background-repeat: no-repeat;
+   background-position: center center;
+   background-attachment: scroll;
+   background-size: cover;
+   border-radius: 0px;
+   box-shadow: 0px 10px 10px rgba(79,79,79,0.40);
+}
+#dhl_banner-overlay
+{
+   position: absolute;
+   top: 0;
+   right: 0;
+   bottom: 0;
+   left: 0;
+   background-image: linear-gradient(to top, #F4A460 0%, rgba(244,164,96,0.00) 100%);
+}
+#bg_banner
+{
+   background-clip: padding-box;
+   background-color: transparent;
+   background-image: url('images/bg_home_banner.png');
+   background-repeat: no-repeat;
+   background-position: center center;
+   background-attachment: scroll;
+   background-size: cover;
+   border-radius: 0px;
+   box-shadow: 0px 10px 10px rgba(79,79,79,0.39);
+}
+#bg_banner-overlay
+{
+   position: absolute;
+   top: 0;
+   right: 0;
+   bottom: 0;
+   left: 0;
+   background-image: linear-gradient(to top, #4F4F4F 0%, rgba(79,79,79,0.00) 100%);
+}
+#Banner_1
+{
+   background-color: transparent;
+   background-image: url('images/ylun_back.png');
+   background-repeat: no-repeat;
+   background-position: center center;
+   background-attachment: scroll;
+   background-size: cover;
+   border-radius: 0px;
+   box-shadow: 0px 10px 10px rgba(79,79,79,0.40);
+}
+#Banner_1-overlay
+{
+   position: absolute;
+   top: 0;
+   right: 0;
+   bottom: 0;
+   left: 0;
+   background-image: linear-gradient(to right, #000000 0%, rgba(0,0,0,0.00) 100%);
+}
+#lg_navbar
+{
+   background-color: rgba(109,98,63,0.97);
+   background-image: none;
+   border: 1px solid rgba(244,239,229,0.06);
+   border-radius: 0px;
+   box-shadow: 0px 0px 18px rgba(79,79,79,0.08);
 }
 #RollOver1
 {
@@ -1538,7 +1538,7 @@ body
    left: 628px;
    top: 126px;
    width: 523px;
-   height: 202px;
+   height: 30px;
    visibility: hidden;
    z-index: 21;
 }
@@ -1585,7 +1585,7 @@ body
    left: 734px;
    top: 34px;
    width: 426px;
-   height: 80px;
+   height: 81px;
    text-align: center;
    z-index: 10;
 }
@@ -1784,63 +1784,6 @@ body
 {
    background-color: #FFFFFF;
    background-image: none;
-}
-#lg_rodape
-{
-   left: 0px;
-   top: 1361px;
-   height: 173px;
-   visibility: visible;
-   display: block;
-}
-#lg_rodape
-{
-   width: 100%;
-}
-#lg_rodape_Container
-{
-   width: 1280px;
-}
-#dhl_banner
-{
-   left: 0px;
-   top: 1014px;
-   height: 349px;
-   visibility: visible;
-   display: block;
-   background-clip: padding-box;
-   background-color: transparent;
-   background-image: url('images/dhl_fundo.png');
-   background-repeat: no-repeat;
-   background-position: center top !important;
-   background-attachment: scroll;
-   background-size: cover;
-   box-shadow: 0px 10px 10px rgba(79,79,79,0.20);
-}
-#dhl_banner
-{
-   width: 100%;
-}
-#dhl_banner_Container
-{
-   width: 1280px;
-}
-#bg_banner
-{
-   left: 0px;
-   top: 620px;
-   height: 396px;
-   visibility: visible;
-   display: block;
-   box-shadow: 0px 10px 10px rgba(79,79,79,0.21);
-}
-#bg_banner
-{
-   width: 100%;
-}
-#bg_banner_Container
-{
-   width: 1280px;
 }
 #wb_Image1
 {
@@ -2115,7 +2058,7 @@ body
    left: 112px;
    top: 47px;
    width: 544px;
-   height: 80px;
+   height: 81px;
    visibility: visible;
    display: inline;
 }
@@ -2142,29 +2085,6 @@ body
 {
    line-height: 60px;
    padding: 0;
-}
-#Banner_1
-{
-   left: 0px;
-   top: 0px;
-   height: 620px;
-   visibility: visible;
-   display: block;
-   background-color: transparent;
-   background-image: url('images/ylun_back.png');
-   background-repeat: no-repeat;
-   background-position: center center !important;
-   background-attachment: scroll;
-   background-size: auto;
-   box-shadow: 0px 10px 10px rgba(79,79,79,0.21);
-}
-#Banner_1
-{
-   width: 100%;
-}
-#Banner_1_Container
-{
-   width: 1280px;
 }
 #wb_Image3
 {
@@ -2311,22 +2231,6 @@ body
    margin: 0;
    padding: 0;
 }
-#lg_navbar
-{
-   left: 0px;
-   top: 0px;
-   height: 59px;
-   visibility: visible;
-   display: block;
-}
-#lg_navbar
-{
-   width: 100%;
-}
-#lg_navbar_Container
-{
-   width: 1276px;
-}
 #wb_main_characters
 {
    left: 640px;
@@ -2343,7 +2247,7 @@ body
    left: 53px;
    top: 101px;
    width: 516px;
-   height: 202px;
+   height: 30px;
    visibility: hidden;
    display: none;
 }
@@ -2352,19 +2256,11 @@ body
    margin: 0;
    padding: 0;
 }
-}
-@media only screen and (min-width: 768px) and (max-width: 1279px)
-{
-body
-{
-   background-color: #FFFFFF;
-   background-image: none;
-}
 #lg_rodape
 {
    left: 0px;
-   top: 1773px;
-   height: 363px;
+   top: 1361px;
+   height: 173px;
    visibility: visible;
    display: block;
 }
@@ -2374,23 +2270,23 @@ body
 }
 #lg_rodape_Container
 {
-   width: 768px;
+   width: 1280px;
 }
 #dhl_banner
 {
    left: 0px;
-   top: 1226px;
-   height: 550px;
+   top: 1014px;
+   height: 349px;
    visibility: visible;
    display: block;
    background-clip: padding-box;
    background-color: transparent;
-   background-image: url('images/dhl_fundo.png');
+   background-image: url('images/dhl_home_banner.png');
    background-repeat: no-repeat;
    background-position: center top !important;
    background-attachment: scroll;
    background-size: cover;
-   box-shadow: 0px 10px 10px rgba(79,79,79,0.20);
+   box-shadow: 0px 10px 10px rgba(79,79,79,0.40);
 }
 #dhl_banner
 {
@@ -2398,16 +2294,16 @@ body
 }
 #dhl_banner_Container
 {
-   width: 768px;
+   width: 1280px;
 }
 #bg_banner
 {
    left: 0px;
    top: 620px;
-   height: 606px;
+   height: 396px;
    visibility: visible;
    display: block;
-   box-shadow: 0px 10px 10px rgba(79,79,79,0.20);
+   box-shadow: 0px 10px 10px rgba(79,79,79,0.39);
 }
 #bg_banner
 {
@@ -2415,7 +2311,54 @@ body
 }
 #bg_banner_Container
 {
-   width: 768px;
+   width: 1280px;
+}
+#Banner_1
+{
+   left: 0px;
+   top: 0px;
+   height: 620px;
+   visibility: visible;
+   display: block;
+   background-color: transparent;
+   background-image: url('images/ylun_back.png');
+   background-repeat: no-repeat;
+   background-position: center center !important;
+   background-attachment: scroll;
+   background-size: auto;
+   box-shadow: 0px 10px 10px rgba(79,79,79,0.39);
+}
+#Banner_1
+{
+   width: 100%;
+}
+#Banner_1_Container
+{
+   width: 1280px;
+}
+#lg_navbar
+{
+   left: 0px;
+   top: 0px;
+   height: 59px;
+   visibility: visible;
+   display: block;
+}
+#lg_navbar
+{
+   width: 100%;
+}
+#lg_navbar_Container
+{
+   width: 1276px;
+}
+}
+@media only screen and (min-width: 768px) and (max-width: 1279px)
+{
+body
+{
+   background-color: #FFFFFF;
+   background-image: none;
 }
 #wb_Image1
 {
@@ -2649,7 +2592,7 @@ body
    left: 155px;
    top: 319px;
    width: 458px;
-   height: 72px;
+   height: 71px;
    visibility: visible;
    display: inline;
 }
@@ -2690,7 +2633,7 @@ body
    left: 155px;
    top: 289px;
    width: 458px;
-   height: 80px;
+   height: 81px;
    visibility: visible;
    display: inline;
 }
@@ -2717,29 +2660,6 @@ body
 {
    line-height: 60px;
    padding: 0;
-}
-#Banner_1
-{
-   left: 0px;
-   top: 0px;
-   height: 621px;
-   visibility: visible;
-   display: block;
-   background-color: transparent;
-   background-image: url('images/ylun_back.png');
-   background-repeat: no-repeat;
-   background-position: center center !important;
-   background-attachment: scroll;
-   background-size: auto;
-   box-shadow: 0px 10px 10px rgba(79,79,79,0.20);
-}
-#Banner_1
-{
-   width: 100%;
-}
-#Banner_1_Container
-{
-   width: 768px;
 }
 #wb_Image3
 {
@@ -2773,7 +2693,7 @@ body
    left: 56px;
    top: 96px;
    width: 662px;
-   height: 122px;
+   height: 134px;
    visibility: visible;
    display: inline;
 }
@@ -2886,22 +2806,6 @@ body
    margin: 0;
    padding: 0;
 }
-#lg_navbar
-{
-   left: 0px;
-   top: 0px;
-   height: 58px;
-   visibility: visible;
-   display: block;
-}
-#lg_navbar
-{
-   width: 100%;
-}
-#lg_navbar_Container
-{
-   width: 764px;
-}
 #wb_main_characters
 {
    left: 395px;
@@ -2918,7 +2822,7 @@ body
    left: 56px;
    top: 96px;
    width: 662px;
-   height: 122px;
+   height: 30px;
    visibility: hidden;
    display: none;
 }
@@ -2927,18 +2831,10 @@ body
    margin: 0;
    padding: 0;
 }
-}
-@media only screen and (max-width: 767px)
-{
-body
-{
-   background-color: #FFFFFF;
-   background-image: none;
-}
 #lg_rodape
 {
    left: 0px;
-   top: 2133px;
+   top: 1773px;
    height: 363px;
    visibility: visible;
    display: block;
@@ -2949,23 +2845,23 @@ body
 }
 #lg_rodape_Container
 {
-   width: 375px;
+   width: 768px;
 }
 #dhl_banner
 {
    left: 0px;
-   top: 1501px;
-   height: 638px;
+   top: 1223px;
+   height: 550px;
    visibility: visible;
    display: block;
    background-clip: padding-box;
    background-color: transparent;
-   background-image: url('images/dhl_fundo.png');
+   background-image: url('images/dhl_home_banner.png');
    background-repeat: no-repeat;
    background-position: center top !important;
    background-attachment: scroll;
    background-size: cover;
-   box-shadow: 0px 10px 10px rgba(79,79,79,0.20);
+   box-shadow: 0px 10px 10px rgba(79,79,79,0.40);
 }
 #dhl_banner
 {
@@ -2973,16 +2869,16 @@ body
 }
 #dhl_banner_Container
 {
-   width: 375px;
+   width: 768px;
 }
 #bg_banner
 {
    left: 0px;
-   top: 751px;
-   height: 753px;
+   top: 621px;
+   height: 606px;
    visibility: visible;
    display: block;
-   box-shadow: 0px 10px 10px rgba(79,79,79,0.20);
+   box-shadow: 0px 10px 10px rgba(79,79,79,0.39);
 }
 #bg_banner
 {
@@ -2990,7 +2886,54 @@ body
 }
 #bg_banner_Container
 {
-   width: 375px;
+   width: 768px;
+}
+#Banner_1
+{
+   left: 0px;
+   top: 0px;
+   height: 621px;
+   visibility: visible;
+   display: block;
+   background-color: transparent;
+   background-image: url('images/ylun_back.png');
+   background-repeat: no-repeat;
+   background-position: center center !important;
+   background-attachment: scroll;
+   background-size: auto;
+   box-shadow: 0px 10px 10px rgba(79,79,79,0.39);
+}
+#Banner_1
+{
+   width: 100%;
+}
+#Banner_1_Container
+{
+   width: 768px;
+}
+#lg_navbar
+{
+   left: 0px;
+   top: 0px;
+   height: 58px;
+   visibility: visible;
+   display: block;
+}
+#lg_navbar
+{
+   width: 100%;
+}
+#lg_navbar_Container
+{
+   width: 764px;
+}
+}
+@media only screen and (max-width: 767px)
+{
+body
+{
+   background-color: #FFFFFF;
+   background-image: none;
 }
 #wb_Image1
 {
@@ -3197,7 +3140,7 @@ body
    left: 10px;
    top: 414px;
    width: 355px;
-   height: 161px;
+   height: 184px;
    visibility: visible;
    display: inline;
 }
@@ -3224,7 +3167,7 @@ body
    left: 10px;
    top: 318px;
    width: 355px;
-   height: 72px;
+   height: 71px;
    visibility: visible;
    display: inline;
 }
@@ -3265,7 +3208,7 @@ body
    left: 10px;
    top: 245px;
    width: 355px;
-   height: 113px;
+   height: 114px;
    visibility: visible;
    display: inline;
 }
@@ -3292,29 +3235,6 @@ body
 {
    line-height: 60px;
    padding: 0;
-}
-#Banner_1
-{
-   left: 0px;
-   top: 0px;
-   height: 754px;
-   visibility: visible;
-   display: block;
-   background-color: transparent;
-   background-image: url('images/ylun_back.png');
-   background-repeat: no-repeat;
-   background-position: center center !important;
-   background-attachment: scroll;
-   background-size: cover;
-   box-shadow: 0px 10px 10px rgba(79,79,79,0.20);
-}
-#Banner_1
-{
-   width: 100%;
-}
-#Banner_1_Container
-{
-   width: 375px;
 }
 #wb_Image3
 {
@@ -3461,22 +3381,6 @@ body
    margin: 0;
    padding: 0;
 }
-#lg_navbar
-{
-   left: 0px;
-   top: 0px;
-   height: 58px;
-   visibility: visible;
-   display: block;
-}
-#lg_navbar
-{
-   width: 100%;
-}
-#lg_navbar_Container
-{
-   width: 371px;
-}
 #wb_main_characters
 {
    left: 16px;
@@ -3501,5 +3405,101 @@ body
 {
    margin: 0;
    padding: 0;
+}
+#lg_rodape
+{
+   left: 0px;
+   top: 2133px;
+   height: 363px;
+   visibility: visible;
+   display: block;
+}
+#lg_rodape
+{
+   width: 100%;
+}
+#lg_rodape_Container
+{
+   width: 375px;
+}
+#dhl_banner
+{
+   left: 0px;
+   top: 1501px;
+   height: 638px;
+   visibility: visible;
+   display: block;
+   background-clip: padding-box;
+   background-color: transparent;
+   background-image: url('images/dhl_home_banner.png');
+   background-repeat: no-repeat;
+   background-position: center top !important;
+   background-attachment: scroll;
+   background-size: cover;
+   box-shadow: 0px 10px 10px rgba(79,79,79,0.39);
+}
+#dhl_banner
+{
+   width: 100%;
+}
+#dhl_banner_Container
+{
+   width: 375px;
+}
+#bg_banner
+{
+   left: 0px;
+   top: 751px;
+   height: 753px;
+   visibility: visible;
+   display: block;
+   box-shadow: 0px 10px 10px rgba(79,79,79,0.41);
+}
+#bg_banner
+{
+   width: 100%;
+}
+#bg_banner_Container
+{
+   width: 375px;
+}
+#Banner_1
+{
+   left: 0px;
+   top: 0px;
+   height: 754px;
+   visibility: visible;
+   display: block;
+   background-color: transparent;
+   background-image: url('images/ylun_back.png');
+   background-repeat: no-repeat;
+   background-position: center center !important;
+   background-attachment: scroll;
+   background-size: cover;
+   box-shadow: 0px 10px 10px rgba(79,79,79,0.40);
+}
+#Banner_1
+{
+   width: 100%;
+}
+#Banner_1_Container
+{
+   width: 375px;
+}
+#lg_navbar
+{
+   left: 0px;
+   top: 0px;
+   height: 58px;
+   visibility: visible;
+   display: block;
+}
+#lg_navbar
+{
+   width: 100%;
+}
+#lg_navbar_Container
+{
+   width: 371px;
 }
 }
