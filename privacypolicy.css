@@ -93,7 +93,7 @@ body
 {
    color: #FECC30;
    border: 0px solid #000000;
-   background-color: rgba(153,67,30,0.00);
+   background-color: rgba(109,97,62,0.00);
    background-image: none;
 }
 #wb_CssMenu1 li.firstmain
@@ -166,7 +166,7 @@ body
    height: auto;
    white-space: normal;
    padding: 10px 5px 9px 5px;
-   background-color: rgba(132,78,40,0.80);
+   background-color: rgba(109,97,62,0.80);
    background-image: none;
    border: 0px solid #CCCCCC;
    color: #FFFFFF;
@@ -757,9 +757,9 @@ body
 #wb_Text2
 {
    color: #673A1F;
-   font-family: Arial;
+   font-family: Inter;
    font-weight: normal;
-   font-size: 29px;
+   font-size: 21px;
 }
 #wb_Text2 div
 {
@@ -1161,7 +1161,7 @@ body
    left: 892px;
    top: 110px;
    width: 918px;
-   height: 60px;
+   height: 67px;
    text-align: center;
    z-index: 8;
 }
@@ -1199,7 +1199,7 @@ body
    left: 891px;
    top: 214px;
    width: 918px;
-   height: 396px;
+   height: 363px;
    text-align: justify;
    z-index: 9;
 }
