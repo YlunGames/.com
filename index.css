@@ -846,7 +846,7 @@ body
    color: #F6F6F6;
    font-family: "Fraunces";
    font-weight: 700;
-   font-size: 27px;
+   font-size: 37px;
 }
 #wb_bg_title div
 {
@@ -1609,7 +1609,7 @@ body
    color: #E7DFD0;
    font-family: Inter;
    font-weight: normal;
-   font-size: 21px;
+   font-size: 16px;
 }
 #wb_legal_texts div
 {
@@ -1668,6 +1668,112 @@ body
    transform: rotate(0deg) scale(1.1,1.1) ;
    transition: transform 300ms linear 0ms;
 }
+#bg_playstation_button
+{
+   border: 0px solid #DDDDDD;
+   border-radius: 0px;
+   margin: 0;
+}
+#bg_playstation_button a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#bg_playstation_button a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#bg_playstation_button span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#bg_playstation_button .hover
+{
+   visibility: hidden;
+}
+#bg_playstation_button:hover .hover
+{
+   visibility: visible;
+}
+#bg_playstation_button:hover span
+{
+   visibility: hidden;
+}
+#bg_playstation_button img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#bg_playstation_button:hover
+{
+   transform: rotate(0deg) scale(1.1,1.1) ;
+   transition: transform 300ms linear 0ms;
+}
+#bg_googleplay_button
+{
+   border: 0px solid #DDDDDD;
+   border-radius: 0px;
+   margin: 0;
+}
+#bg_googleplay_button a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#bg_googleplay_button a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#bg_googleplay_button span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#bg_googleplay_button .hover
+{
+   visibility: hidden;
+}
+#bg_googleplay_button:hover .hover
+{
+   visibility: visible;
+}
+#bg_googleplay_button:hover span
+{
+   visibility: hidden;
+}
+#bg_googleplay_button img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#bg_googleplay_button:hover
+{
+   transform: rotate(0deg) scale(1.1,1.1) ;
+   transition: transform 300ms linear 0ms;
+}
 #RollOver1
 {
    position: absolute;
@@ -1676,7 +1782,7 @@ body
    width: 28px;
    height: 28px;
    overflow: hidden;
-   z-index: 28;
+   z-index: 30;
 }
 #wb_CssMenu1
 {
@@ -1685,22 +1791,32 @@ body
    top: 26px;
    width: 620px;
    height: 39px;
-   z-index: 26;
+   z-index: 28;
 }
 #wb_ThemeableButton1
 {
    position: absolute;
    left: 628px;
-   top: 255px;
+   top: 305px;
    width: 271px;
    height: 68px;
    z-index: 10;
 }
+#bg_playstation_button
+{
+   position: absolute;
+   left: 1710px;
+   top: 289px;
+   width: 68px;
+   height: 68px;
+   overflow: hidden;
+   z-index: 19;
+}
 #bg_xbox_button
 {
    position: absolute;
-   left: 1617px;
-   top: 249px;
+   left: 1622px;
+   top: 289px;
    width: 68px;
    height: 68px;
    overflow: hidden;
@@ -1732,7 +1848,7 @@ body
    width: 28px;
    height: 28px;
    overflow: hidden;
-   z-index: 31;
+   z-index: 33;
 }
 #wb_OverlayMenu1
 {
@@ -1742,7 +1858,7 @@ body
    width: 56px;
    height: 49px;
    visibility: hidden;
-   z-index: 27;
+   z-index: 29;
 }
 #wb_Image1
 {
@@ -1751,13 +1867,13 @@ body
    top: 12px;
    width: 209px;
    height: 36px;
-   z-index: 25;
+   z-index: 27;
 }
 #bg_nitendo_button
 {
    position: absolute;
-   left: 1537px;
-   top: 249px;
+   left: 1534px;
+   top: 289px;
    width: 68px;
    height: 68px;
    overflow: hidden;
@@ -1767,7 +1883,7 @@ body
 {
    position: absolute;
    left: 717px;
-   top: 45px;
+   top: 75px;
    width: 386px;
    height: 246px;
    z-index: 14;
@@ -1776,7 +1892,7 @@ body
 {
    position: absolute;
    left: 926px;
-   top: 255px;
+   top: 305px;
    width: 68px;
    height: 68px;
    overflow: hidden;
@@ -1800,7 +1916,7 @@ body
    width: 22px;
    height: 13px;
    text-align: center;
-   z-index: 21;
+   z-index: 23;
 }
 #RollOver5
 {
@@ -1817,10 +1933,10 @@ body
    position: absolute;
    text-align: center;
    left: 0px;
-   top: 1366px;
+   top: 1468px;
    width: 100%;
    height: 566px;
-   z-index: 33;
+   z-index: 35;
 }
 #wb_Text5
 {
@@ -1830,7 +1946,7 @@ body
    width: 1441px;
    height: 134px;
    text-align: center;
-   z-index: 32;
+   z-index: 34;
 }
 #wb_title_banner_mobile
 {
@@ -1841,13 +1957,13 @@ body
    height: 30px;
    visibility: hidden;
    text-align: center;
-   z-index: 24;
+   z-index: 26;
 }
 #wb_Text6
 {
    position: absolute;
    left: 628px;
-   top: 116px;
+   top: 136px;
    width: 649px;
    height: 125px;
    z-index: 7;
@@ -1865,10 +1981,10 @@ body
    position: absolute;
    text-align: center;
    left: 0px;
-   top: 1014px;
+   top: 1068px;
    width: 100%;
-   height: 352px;
-   z-index: 34;
+   height: 400px;
+   z-index: 36;
 }
 #wb_TextMenu1
 {
@@ -1913,13 +2029,13 @@ body
    top: 126px;
    width: 523px;
    height: 202px;
-   z-index: 20;
+   z-index: 22;
 }
 #wb_Image6
 {
    position: absolute;
-   left: 1349px;
-   top: 34px;
+   left: 1403px;
+   top: 69px;
    width: 376px;
    height: 236px;
    z-index: 8;
@@ -1960,15 +2076,15 @@ body
    width: 649px;
    height: 188px;
    text-align: justify;
-   z-index: 19;
+   z-index: 21;
 }
 #wb_legal_texts
 {
    position: absolute;
    left: 630px;
-   top: 266px;
+   top: 306px;
    width: 1437px;
-   height: 262px;
+   height: 180px;
    text-align: center;
    z-index: 6;
 }
@@ -1985,8 +2101,8 @@ body
 #bg_steam_button
 {
    position: absolute;
-   left: 1701px;
-   top: 249px;
+   left: 1798px;
+   top: 289px;
    width: 68px;
    height: 68px;
    overflow: hidden;
@@ -1996,21 +2112,21 @@ body
 {
    position: absolute;
    left: 1243px;
-   top: 125px;
-   width: 697px;
-   height: 96px;
+   top: 147px;
+   width: 712px;
+   height: 100px;
    text-align: justify;
    z-index: 13;
 }
 #wb_main_characters
 {
    position: absolute;
-   left: 1379px;
-   top: 79px;
-   width: 683px;
-   height: 560px;
+   left: 1530px;
+   top: 152px;
+   width: 532px;
+   height: 487px;
    text-align: center;
-   z-index: 23;
+   z-index: 25;
 }
 #Banner_1
 {
@@ -2020,15 +2136,25 @@ body
    top: 0px;
    width: 100%;
    height: 670px;
-   z-index: 36;
+   z-index: 38;
+}
+#bg_googleplay_button
+{
+   position: absolute;
+   left: 1887px;
+   top: 289px;
+   width: 68px;
+   height: 68px;
+   overflow: hidden;
+   z-index: 20;
 }
 #wb_bg_title
 {
    position: absolute;
    left: 1245px;
-   top: 61px;
+   top: 75px;
    width: 697px;
-   height: 49px;
+   height: 54px;
    text-align: center;
    z-index: 15;
 }
@@ -2048,13 +2174,13 @@ body
    width: 28px;
    height: 28px;
    overflow: hidden;
-   z-index: 29;
+   z-index: 31;
 }
 #wb_ThemeableButton2
 {
    position: absolute;
    left: 1243px;
-   top: 249px;
+   top: 289px;
    width: 271px;
    height: 68px;
    z-index: 12;
@@ -2067,7 +2193,7 @@ body
    width: 28px;
    height: 28px;
    overflow: hidden;
-   z-index: 30;
+   z-index: 32;
 }
 #wb_Text8
 {
@@ -2076,7 +2202,7 @@ body
    top: 619px;
    width: 99px;
    height: 32px;
-   z-index: 22;
+   z-index: 24;
 }
 #bg_banner
 {
@@ -2085,8 +2211,8 @@ body
    left: 0px;
    top: 669px;
    width: 100%;
-   height: 345px;
-   z-index: 35;
+   height: 400px;
+   z-index: 37;
 }
 @media only screen and (min-width: 1280px) and (max-width: 2699px)
 {
@@ -2281,8 +2407,8 @@ body
 }
 #wb_ThemeableButton2
 {
-   left: 621px;
-   top: 284px;
+   left: 519px;
+   top: 344px;
    width: 271px;
    height: 68px;
    visibility: visible;
@@ -2300,10 +2426,10 @@ body
 }
 #wb_Text3
 {
-   left: 620px;
-   top: 141px;
-   width: 544px;
-   height: 120px;
+   left: 519px;
+   top: 180px;
+   width: 711px;
+   height: 96px;
    visibility: visible;
    display: inline;
 }
@@ -2316,8 +2442,8 @@ body
 }
 #wb_Image2
 {
-   left: 126px;
-   top: 50px;
+   left: 56px;
+   top: 90px;
    width: 383px;
    height: 244px;
    visibility: visible;
@@ -2344,9 +2470,9 @@ body
 #wb_Text6
 {
    left: 112px;
-   top: 257px;
+   top: 177px;
    width: 544px;
-   height: 92px;
+   height: 120px;
    visibility: visible;
    display: inline;
 }
@@ -2371,9 +2497,9 @@ body
 #wb_Text7
 {
    left: 112px;
-   top: 157px;
+   top: 67px;
    width: 544px;
-   height: 81px;
+   height: 70px;
    visibility: visible;
    display: inline;
 }
@@ -2387,7 +2513,7 @@ body
 #wb_ThemeableButton1
 {
    left: 112px;
-   top: 370px;
+   top: 380px;
    width: 271px;
    height: 68px;
    visibility: visible;
@@ -2538,10 +2664,10 @@ body
 }
 #wb_main_characters
 {
-   left: 640px;
-   top: 130px;
-   width: 588px;
-   height: 469px;
+   left: 685px;
+   top: 102px;
+   width: 543px;
+   height: 497px;
    visibility: visible;
    display: inline;
    margin: 0;
@@ -2564,7 +2690,7 @@ body
 #lg_rodape
 {
    left: 0px;
-   top: 1361px;
+   top: 1571px;
    height: 368px;
    visibility: visible;
    display: block;
@@ -2580,8 +2706,8 @@ body
 #dhl_banner
 {
    left: 0px;
-   top: 904px;
-   height: 459px;
+   top: 1094px;
+   height: 480px;
    visibility: visible;
    display: block;
    background-clip: padding-box;
@@ -2605,7 +2731,7 @@ body
 {
    left: 0px;
    top: 620px;
-   height: 396px;
+   height: 480px;
    visibility: visible;
    display: block;
    box-shadow: 0px 10px 10px rgba(79,79,79,0.39);
@@ -2659,8 +2785,8 @@ body
 }
 #bg_nitendo_button
 {
-   left: 916px;
-   top: 284px;
+   left: 810px;
+   top: 344px;
    width: 68px;
    height: 68px;
    visibility: visible;
@@ -2668,8 +2794,8 @@ body
 }
 #bg_steam_button
 {
-   left: 1081px;
-   top: 284px;
+   left: 1074px;
+   top: 344px;
    width: 68px;
    height: 68px;
    visibility: visible;
@@ -2677,8 +2803,8 @@ body
 }
 #bg_xbox_button
 {
-   left: 997px;
-   top: 284px;
+   left: 898px;
+   top: 344px;
    width: 68px;
    height: 68px;
    visibility: visible;
@@ -2687,15 +2813,15 @@ body
 #wb_legal_texts
 {
    left: 50px;
-   top: 179px;
+   top: 236px;
    width: 1180px;
-   height: 170px;
+   height: 116px;
    visibility: visible;
    display: inline;
 }
 #wb_legal_texts
 {
-   font-size: 20px;
+   font-size: 16px;
    margin: 0;
    padding: 0;
    text-align: center;
@@ -2703,7 +2829,25 @@ body
 #dhl_steam_button
 {
    left: 410px;
-   top: 370px;
+   top: 380px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_playstation_button
+{
+   left: 986px;
+   top: 344px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_googleplay_button
+{
+   left: 1162px;
+   top: 344px;
    width: 68px;
    height: 68px;
    visibility: visible;
@@ -2904,8 +3048,8 @@ body
 #wb_ThemeableButton2
 {
    left: 50px;
-   top: 507px;
-   width: 271px;
+   top: 506px;
+   width: 240px;
    height: 68px;
    visibility: visible;
    display: inline;
@@ -3160,10 +3304,10 @@ body
 }
 #wb_main_characters
 {
-   left: 395px;
-   top: 350px;
-   width: 319px;
-   height: 260px;
+   left: 426px;
+   top: 347px;
+   width: 288px;
+   height: 263px;
    visibility: visible;
    display: inline;
    margin: 0;
@@ -3281,7 +3425,7 @@ body
 }
 #bg_nitendo_button
 {
-   left: 339px;
+   left: 308px;
    top: 506px;
    width: 68px;
    height: 68px;
@@ -3290,7 +3434,7 @@ body
 }
 #bg_steam_button
 {
-   left: 500px;
+   left: 566px;
    top: 506px;
    width: 68px;
    height: 68px;
@@ -3299,7 +3443,7 @@ body
 }
 #bg_xbox_button
 {
-   left: 420px;
+   left: 394px;
    top: 506px;
    width: 68px;
    height: 68px;
@@ -3309,15 +3453,15 @@ body
 #wb_legal_texts
 {
    left: 53px;
-   top: 305px;
+   top: 380px;
    width: 665px;
-   height: 242px;
+   height: 171px;
    visibility: visible;
    display: inline;
 }
 #wb_legal_texts
 {
-   font-size: 20px;
+   font-size: 16px;
    margin: 0;
    padding: 0;
    text-align: center;
@@ -3326,6 +3470,24 @@ body
 {
    left: 343px;
    top: 465px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_playstation_button
+{
+   left: 480px;
+   top: 507px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_googleplay_button
+{
+   left: 651px;
+   top: 506px;
    width: 68px;
    height: 68px;
    visibility: visible;
@@ -3525,9 +3687,9 @@ body
 }
 #wb_ThemeableButton2
 {
-   left: 39px;
-   top: 616px;
-   width: 271px;
+   left: 11px;
+   top: 634px;
+   width: 349px;
    height: 68px;
    visibility: visible;
    display: inline;
@@ -3630,9 +3792,9 @@ body
 }
 #wb_ThemeableButton1
 {
-   left: 35px;
+   left: 11px;
    top: 604px;
-   width: 271px;
+   width: 350px;
    height: 68px;
    visibility: visible;
    display: inline;
@@ -3782,10 +3944,10 @@ body
 }
 #wb_main_characters
 {
-   left: 16px;
-   top: 403px;
-   width: 344px;
-   height: 280px;
+   left: 12px;
+   top: 347px;
+   width: 348px;
+   height: 319px;
    visibility: visible;
    display: inline;
    margin: 0;
@@ -3903,7 +4065,7 @@ body
 }
 #bg_nitendo_button
 {
-   left: 38px;
+   left: 10px;
    top: 531px;
    width: 68px;
    height: 68px;
@@ -3912,7 +4074,7 @@ body
 }
 #bg_steam_button
 {
-   left: 198px;
+   left: 223px;
    top: 531px;
    width: 68px;
    height: 68px;
@@ -3921,7 +4083,7 @@ body
 }
 #bg_xbox_button
 {
-   left: 115px;
+   left: 81px;
    top: 531px;
    width: 68px;
    height: 68px;
@@ -3946,8 +4108,26 @@ body
 }
 #dhl_steam_button
 {
-   left: 136px;
-   top: 521px;
+   left: 152px;
+   top: 520px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_playstation_button
+{
+   left: 152px;
+   top: 531px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_googleplay_button
+{
+   left: 294px;
+   top: 531px;
    width: 68px;
    height: 68px;
    visibility: visible;

@@ -466,102 +466,6 @@ body
 {
    text-align: justify;
 }
-#RollOver9
-{
-   border: 0px solid #DDDDDD;
-   border-radius: 0px;
-   margin: 0;
-}
-#RollOver9 a
-{
-   display: block;
-   position: relative;
-   height: 100%;
-   width: 100%;
-}
-#RollOver9 a img
-{
-   position: absolute;
-   z-index: 1;
-   border-width: 0;
-}
-#RollOver9 span
-{
-   display: block;
-   height: 100%;
-   width: 100%;
-   position: absolute;
-   z-index: 2;
-}
-#RollOver9 .hover
-{
-   visibility: hidden;
-}
-#RollOver9:hover .hover
-{
-   visibility: visible;
-}
-#RollOver9:hover span
-{
-   visibility: hidden;
-}
-#RollOver9 img
-{
-   border-width: 0;
-   position: absolute;
-   left: 0;
-   top: 0;
-   width: 100%;
-   height: 100%;
-}
-#RollOver10
-{
-   border: 0px solid #DDDDDD;
-   border-radius: 0px;
-   margin: 0;
-}
-#RollOver10 a
-{
-   display: block;
-   position: relative;
-   height: 100%;
-   width: 100%;
-}
-#RollOver10 a img
-{
-   position: absolute;
-   z-index: 1;
-   border-width: 0;
-}
-#RollOver10 span
-{
-   display: block;
-   height: 100%;
-   width: 100%;
-   position: absolute;
-   z-index: 2;
-}
-#RollOver10 .hover
-{
-   visibility: hidden;
-}
-#RollOver10:hover .hover
-{
-   visibility: visible;
-}
-#RollOver10:hover span
-{
-   visibility: hidden;
-}
-#RollOver10 img
-{
-   border-width: 0;
-   position: absolute;
-   left: 0;
-   top: 0;
-   width: 100%;
-   height: 100%;
-}
 #YouTube1 img
 {
    left: 0;
@@ -1411,48 +1315,6 @@ body
    top: 0;
    width: 100%;
    height: 100%;
-}
-#wb_Text2 
-{
-   background-color: transparent;
-   background-image: none;
-   border: 0px solid #000000;
-   border-radius: 0px;
-   padding: 0;
-   margin: 0;
-   text-align: center;
-}
-#wb_Text2
-{
-   color: #FFFFFF;
-   font-family: Arial;
-   font-weight: normal;
-   font-size: 20px;
-}
-#wb_Text2 div
-{
-   text-align: center;
-}
-#wb_Text4 
-{
-   background-color: transparent;
-   background-image: none;
-   border: 0px solid #000000;
-   border-radius: 0px;
-   padding: 0;
-   margin: 0;
-   text-align: center;
-}
-#wb_Text4
-{
-   color: #FFFFFF;
-   font-family: Arial;
-   font-weight: normal;
-   font-size: 20px;
-}
-#wb_Text4 div
-{
-   text-align: center;
 }
 #wb_Heading4
 {
@@ -2489,6 +2351,292 @@ body
    width: 100%;
    height: 100%;
 }
+#bg_nitendo_button
+{
+   border: 0px solid #DDDDDD;
+   border-radius: 0px;
+   margin: 0;
+}
+#bg_nitendo_button a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#bg_nitendo_button a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#bg_nitendo_button span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#bg_nitendo_button .hover
+{
+   visibility: hidden;
+}
+#bg_nitendo_button:hover .hover
+{
+   visibility: visible;
+}
+#bg_nitendo_button:hover span
+{
+   visibility: hidden;
+}
+#bg_nitendo_button img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#bg_nitendo_button:hover
+{
+   transform: rotate(0deg) scale(1.1,1.1) ;
+   transition: transform 300ms linear 0ms;
+}
+#bg_xbox_button
+{
+   border: 0px solid #DDDDDD;
+   border-radius: 0px;
+   margin: 0;
+}
+#bg_xbox_button a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#bg_xbox_button a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#bg_xbox_button span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#bg_xbox_button .hover
+{
+   visibility: hidden;
+}
+#bg_xbox_button:hover .hover
+{
+   visibility: visible;
+}
+#bg_xbox_button:hover span
+{
+   visibility: hidden;
+}
+#bg_xbox_button img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#bg_xbox_button:hover
+{
+   transform: rotate(0deg) scale(1.1,1.1) ;
+   transition: transform 300ms linear 0ms;
+}
+#bg_playstation_button
+{
+   border: 0px solid #DDDDDD;
+   border-radius: 0px;
+   margin: 0;
+}
+#bg_playstation_button a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#bg_playstation_button a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#bg_playstation_button span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#bg_playstation_button .hover
+{
+   visibility: hidden;
+}
+#bg_playstation_button:hover .hover
+{
+   visibility: visible;
+}
+#bg_playstation_button:hover span
+{
+   visibility: hidden;
+}
+#bg_playstation_button img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#bg_playstation_button:hover
+{
+   transform: rotate(0deg) scale(1.1,1.1) ;
+   transition: transform 300ms linear 0ms;
+}
+#bg_steam_button
+{
+   border: 0px solid #DDDDDD;
+   border-radius: 0px;
+   margin: 0;
+}
+#bg_steam_button a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#bg_steam_button a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#bg_steam_button span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#bg_steam_button .hover
+{
+   visibility: hidden;
+}
+#bg_steam_button:hover .hover
+{
+   visibility: visible;
+}
+#bg_steam_button:hover span
+{
+   visibility: hidden;
+}
+#bg_steam_button img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#bg_steam_button:hover
+{
+   transform: rotate(0deg) scale(1.1,1.1) ;
+   transition: transform 300ms linear 0ms;
+}
+#bg_googleplay_button
+{
+   border: 0px solid #DDDDDD;
+   border-radius: 0px;
+   margin: 0;
+}
+#bg_googleplay_button a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#bg_googleplay_button a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#bg_googleplay_button span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#bg_googleplay_button .hover
+{
+   visibility: hidden;
+}
+#bg_googleplay_button:hover .hover
+{
+   visibility: visible;
+}
+#bg_googleplay_button:hover span
+{
+   visibility: hidden;
+}
+#bg_googleplay_button img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#bg_googleplay_button:hover
+{
+   transform: rotate(0deg) scale(1.1,1.1) ;
+   transition: transform 300ms linear 0ms;
+}
+#wb_Text7 
+{
+   background-color: transparent;
+   background-image: none;
+   border: 0px solid #000000;
+   border-radius: 0px;
+   padding: 0;
+   margin: 0;
+   text-align: center;
+}
+#wb_Text7
+{
+   color: #FECB31;
+   font-family: Inter;
+   font-weight: normal;
+   font-size: 53px;
+}
+#wb_Text7 div
+{
+   text-align: center;
+}
 #wb_CssMenu1
 {
    position: absolute;
@@ -2496,7 +2644,7 @@ body
    top: 22px;
    width: 620px;
    height: 39px;
-   z-index: 52;
+   z-index: 54;
 }
 #wb_ThemeableButton1
 {
@@ -2505,7 +2653,7 @@ body
    top: 410px;
    width: 388px;
    height: 58px;
-   z-index: 41;
+   z-index: 39;
 }
 #RollOver1
 {
@@ -2515,7 +2663,7 @@ body
    width: 105px;
    height: 104px;
    overflow: hidden;
-   z-index: 37;
+   z-index: 35;
 }
 #wb_miguel_desc
 {
@@ -2524,7 +2672,7 @@ body
    top: 853px;
    width: 368px;
    height: 216px;
-   z-index: 33;
+   z-index: 31;
 }
 #ylun_x
 {
@@ -2534,7 +2682,7 @@ body
    width: 57px;
    height: 56px;
    overflow: hidden;
-   z-index: 5;
+   z-index: 3;
 }
 #footer
 {
@@ -2543,8 +2691,8 @@ body
    left: 0px;
    top: 4138px;
    width: 100%;
-   height: 408px;
-   z-index: 58;
+   height: 426px;
+   z-index: 60;
 }
 #RollOver6
 {
@@ -2554,7 +2702,27 @@ body
    width: 28px;
    height: 28px;
    overflow: hidden;
-   z-index: 55;
+   z-index: 57;
+}
+#bg_playstation_button
+{
+   position: absolute;
+   left: 1697px;
+   top: 640px;
+   width: 100px;
+   height: 100px;
+   overflow: hidden;
+   z-index: 50;
+}
+#bg_xbox_button
+{
+   position: absolute;
+   left: 1561px;
+   top: 640px;
+   width: 100px;
+   height: 100px;
+   overflow: hidden;
+   z-index: 49;
 }
 #jp_insta
 {
@@ -2564,7 +2732,7 @@ body
    width: 33px;
    height: 34px;
    overflow: hidden;
-   z-index: 23;
+   z-index: 21;
 }
 #miguel_youtube
 {
@@ -2574,7 +2742,7 @@ body
    width: 33px;
    height: 34px;
    overflow: hidden;
-   z-index: 20;
+   z-index: 18;
 }
 #lg_rodape_Container
 {
@@ -2592,7 +2760,7 @@ body
    width: 28px;
    height: 28px;
    overflow: hidden;
-   z-index: 56;
+   z-index: 58;
 }
 #wb_OverlayMenu1
 {
@@ -2602,7 +2770,7 @@ body
    width: 56px;
    height: 49px;
    visibility: hidden;
-   z-index: 53;
+   z-index: 55;
 }
 #wb_Image1
 {
@@ -2611,7 +2779,17 @@ body
    top: 11px;
    width: 209px;
    height: 36px;
-   z-index: 51;
+   z-index: 53;
+}
+#bg_nitendo_button
+{
+   position: absolute;
+   left: 1425px;
+   top: 640px;
+   width: 100px;
+   height: 100px;
+   overflow: hidden;
+   z-index: 48;
 }
 #cassio_inst
 {
@@ -2621,7 +2799,7 @@ body
    width: 33px;
    height: 34px;
    overflow: hidden;
-   z-index: 14;
+   z-index: 12;
 }
 #adriano_x
 {
@@ -2631,7 +2809,7 @@ body
    width: 33px;
    height: 34px;
    overflow: hidden;
-   z-index: 10;
+   z-index: 8;
 }
 #wb_Image2
 {
@@ -2640,7 +2818,7 @@ body
    top: 87px;
    width: 386px;
    height: 246px;
-   z-index: 45;
+   z-index: 43;
 }
 #RollOver4
 {
@@ -2650,7 +2828,7 @@ body
    width: 105px;
    height: 104px;
    overflow: hidden;
-   z-index: 40;
+   z-index: 38;
 }
 #wb_cassio_desc
 {
@@ -2659,7 +2837,7 @@ body
    top: 526px;
    width: 356px;
    height: 108px;
-   z-index: 29;
+   z-index: 27;
 }
 #wb_adriano_desc
 {
@@ -2668,17 +2846,7 @@ body
    top: 526px;
    width: 353px;
    height: 162px;
-   z-index: 26;
-}
-#wb_Text4
-{
-   position: absolute;
-   left: 628px;
-   top: 357px;
-   width: 1441px;
-   height: 23px;
-   text-align: center;
-   z-index: 0;
+   z-index: 24;
 }
 #RollOver5
 {
@@ -2688,7 +2856,7 @@ body
    width: 28px;
    height: 28px;
    overflow: hidden;
-   z-index: 54;
+   z-index: 56;
 }
 #SlideShow2
 {
@@ -2697,7 +2865,7 @@ body
    top: 116px;
    width: 1442px;
    height: 1086px;
-   z-index: 44;
+   z-index: 42;
 }
 #wb_Text5
 {
@@ -2707,7 +2875,7 @@ body
    width: 1442px;
    height: 58px;
    text-align: center;
-   z-index: 42;
+   z-index: 40;
 }
 #wb_miguel_title
 {
@@ -2716,7 +2884,7 @@ body
    top: 790px;
    width: 370px;
    height: 49px;
-   z-index: 32;
+   z-index: 30;
 }
 #lg_rodape
 {
@@ -2726,7 +2894,7 @@ body
    top: 2705px;
    width: 100%;
    height: 1438px;
-   z-index: 59;
+   z-index: 61;
 }
 #wb_Text6
 {
@@ -2735,7 +2903,7 @@ body
    top: 366px;
    width: 575px;
    height: 202px;
-   z-index: 50;
+   z-index: 46;
 }
 #title
 {
@@ -2745,7 +2913,7 @@ body
    top: 0px;
    width: 100%;
    height: 848px;
-   z-index: 62;
+   z-index: 64;
 }
 #SlideShow2_back
 {
@@ -2771,7 +2939,7 @@ body
    top: 808px;
    width: 182px;
    height: 178px;
-   z-index: 18;
+   z-index: 16;
 }
 #wb_fabio_foto
 {
@@ -2780,7 +2948,7 @@ body
    top: 798px;
    width: 182px;
    height: 178px;
-   z-index: 16;
+   z-index: 14;
 }
 #cassio_email
 {
@@ -2790,7 +2958,7 @@ body
    width: 33px;
    height: 34px;
    overflow: hidden;
-   z-index: 15;
+   z-index: 13;
 }
 #adriano_email
 {
@@ -2800,16 +2968,26 @@ body
    width: 33px;
    height: 34px;
    overflow: hidden;
-   z-index: 12;
+   z-index: 10;
 }
 #wb_TextMenu1
 {
    position: absolute;
    left: 628px;
-   top: 215px;
+   top: 185px;
    width: 1441px;
    height: 52px;
-   z-index: 3;
+   z-index: 1;
+}
+#wb_Text7
+{
+   position: absolute;
+   left: 1425px;
+   top: 543px;
+   width: 646px;
+   height: 65px;
+   text-align: center;
+   z-index: 47;
 }
 #wb_fabio_title
 {
@@ -2818,7 +2996,7 @@ body
    top: 791px;
    width: 356px;
    height: 49px;
-   z-index: 30;
+   z-index: 28;
 }
 #wb_cassio_text
 {
@@ -2827,7 +3005,7 @@ body
    top: 459px;
    width: 356px;
    height: 49px;
-   z-index: 28;
+   z-index: 26;
 }
 #lg_navbar_Container
 {
@@ -2845,7 +3023,7 @@ body
    width: 33px;
    height: 34px;
    overflow: hidden;
-   z-index: 19;
+   z-index: 17;
 }
 #fabio_email
 {
@@ -2855,7 +3033,7 @@ body
    width: 33px;
    height: 34px;
    overflow: hidden;
-   z-index: 17;
+   z-index: 15;
 }
 #RollOver8
 {
@@ -2865,7 +3043,7 @@ body
    width: 28px;
    height: 28px;
    overflow: hidden;
-   z-index: 57;
+   z-index: 59;
 }
 #SlideShow2_next
 {
@@ -2888,7 +3066,7 @@ body
    top: 72px;
    width: 1440px;
    height: 57px;
-   z-index: 36;
+   z-index: 34;
 }
 #wb_Text1
 {
@@ -2897,7 +3075,7 @@ body
    top: 134px;
    width: 868px;
    height: 189px;
-   z-index: 25;
+   z-index: 23;
 }
 #adriano_linkdin
 {
@@ -2907,7 +3085,7 @@ body
    width: 33px;
    height: 34px;
    overflow: hidden;
-   z-index: 11;
+   z-index: 9;
 }
 #footer_Container
 {
@@ -2917,26 +3095,6 @@ body
    margin-right: auto;
    text-align: left;
 }
-#RollOver9
-{
-   position: absolute;
-   left: 1532px;
-   top: 513px;
-   width: 193px;
-   height: 61px;
-   overflow: hidden;
-   z-index: 47;
-}
-#wb_Text2
-{
-   position: absolute;
-   left: 628px;
-   top: 325px;
-   width: 1441px;
-   height: 23px;
-   text-align: center;
-   z-index: 1;
-}
 #lg_navbar
 {
    position: absolute;
@@ -2945,7 +3103,17 @@ body
    top: 0px;
    width: 99.9259%;
    height: 72px;
-   z-index: 63;
+   z-index: 65;
+}
+#bg_steam_button
+{
+   position: absolute;
+   left: 1833px;
+   top: 640px;
+   width: 100px;
+   height: 100px;
+   overflow: hidden;
+   z-index: 51;
 }
 #wb_Text3
 {
@@ -2955,7 +3123,7 @@ body
    width: 575px;
    height: 150px;
    text-align: justify;
-   z-index: 46;
+   z-index: 44;
 }
 #wb_Heading2
 {
@@ -2964,7 +3132,7 @@ body
    top: 38px;
    width: 1440px;
    height: 57px;
-   z-index: 43;
+   z-index: 41;
 }
 #wb_jp_desc
 {
@@ -2973,7 +3141,7 @@ body
    top: 1184px;
    width: 356px;
    height: 162px;
-   z-index: 35;
+   z-index: 33;
 }
 #wb_fabio_desc
 {
@@ -2982,7 +3150,7 @@ body
    top: 858px;
    width: 356px;
    height: 135px;
-   z-index: 31;
+   z-index: 29;
 }
 #jp_emai
 {
@@ -2993,7 +3161,7 @@ body
    width: 33px;
    height: 34px;
    overflow: hidden;
-   z-index: 24;
+   z-index: 22;
 }
 #ylun_discord
 {
@@ -3003,7 +3171,7 @@ body
    width: 57px;
    height: 56px;
    overflow: hidden;
-   z-index: 7;
+   z-index: 5;
 }
 #ylun_insta
 {
@@ -3013,7 +3181,7 @@ body
    width: 57px;
    height: 56px;
    overflow: hidden;
-   z-index: 6;
+   z-index: 4;
 }
 #ylun_blueskye
 {
@@ -3023,17 +3191,27 @@ body
    width: 57px;
    height: 56px;
    overflow: hidden;
-   z-index: 4;
+   z-index: 2;
+}
+#bg_googleplay_button
+{
+   position: absolute;
+   left: 1970px;
+   top: 640px;
+   width: 100px;
+   height: 100px;
+   overflow: hidden;
+   z-index: 52;
 }
 #wb_ylun_2025
 {
    position: absolute;
    left: 628px;
-   top: 292px;
+   top: 282px;
    width: 1440px;
-   height: 22px;
+   height: 134px;
    text-align: center;
-   z-index: 2;
+   z-index: 0;
 }
 #Layer1
 {
@@ -3043,7 +3221,7 @@ body
    top: 848px;
    width: 100%;
    height: 1323px;
-   z-index: 61;
+   z-index: 63;
 }
 #miguel_email
 {
@@ -3054,7 +3232,7 @@ body
    width: 33px;
    height: 34px;
    overflow: hidden;
-   z-index: 21;
+   z-index: 19;
 }
 #wb_cassio_foto
 {
@@ -3063,17 +3241,7 @@ body
    top: 466px;
    width: 182px;
    height: 178px;
-   z-index: 13;
-}
-#RollOver10
-{
-   position: absolute;
-   left: 1762px;
-   top: 512px;
-   width: 193px;
-   height: 62px;
-   overflow: hidden;
-   z-index: 48;
+   z-index: 11;
 }
 #title_Container
 {
@@ -3091,7 +3259,7 @@ body
    top: 2169px;
    width: 100%;
    height: 548px;
-   z-index: 60;
+   z-index: 62;
 }
 #wb_adriano_title
 {
@@ -3100,7 +3268,7 @@ body
    top: 459px;
    width: 356px;
    height: 49px;
-   z-index: 27;
+   z-index: 25;
 }
 #RollOver2
 {
@@ -3110,7 +3278,7 @@ body
    width: 105px;
    height: 104px;
    overflow: hidden;
-   z-index: 38;
+   z-index: 36;
 }
 #wb_jp_title
 {
@@ -3119,7 +3287,7 @@ body
    top: 1117px;
    width: 356px;
    height: 49px;
-   z-index: 34;
+   z-index: 32;
 }
 #wb_adriano_foto
 {
@@ -3128,7 +3296,7 @@ body
    top: 466px;
    width: 182px;
    height: 178px;
-   z-index: 9;
+   z-index: 7;
 }
 #wb_YouTube1
 {
@@ -3137,7 +3305,7 @@ body
    top: 114px;
    width: 634px;
    height: 352px;
-   z-index: 49;
+   z-index: 45;
 }
 #Layer1_Container
 {
@@ -3155,7 +3323,7 @@ body
    width: 105px;
    height: 104px;
    overflow: hidden;
-   z-index: 39;
+   z-index: 37;
 }
 #wb_jp_foto
 {
@@ -3164,7 +3332,7 @@ body
    top: 1154px;
    width: 167px;
    height: 163px;
-   z-index: 22;
+   z-index: 20;
 }
 #wb_ylun_logo
 {
@@ -3173,7 +3341,7 @@ body
    top: 99px;
    width: 477px;
    height: 212px;
-   z-index: 8;
+   z-index: 6;
 }
 @media only screen and (min-width: 1280px) and (max-width: 2699px)
 {
@@ -3202,7 +3370,7 @@ body
 {
    left: 0px;
    top: 3380px;
-   height: 257px;
+   height: 286px;
    visibility: visible;
    display: block;
 }
@@ -3279,9 +3447,9 @@ body
 #wb_ylun_2025
 {
    left: 50px;
-   top: 178px;
+   top: 169px;
    width: 1183px;
-   height: 18px;
+   height: 108px;
    visibility: visible;
    display: inline;
 }
@@ -3305,7 +3473,7 @@ body
 }
 #ylun_x
 {
-   left: 565px;
+   left: 596px;
    top: 45px;
    width: 33px;
    height: 34px;
@@ -3314,8 +3482,8 @@ body
 }
 #ylun_insta
 {
-   left: 509px;
-   top: 45px;
+   left: 541px;
+   top: 44px;
    width: 33px;
    height: 34px;
    visibility: visible;
@@ -3323,7 +3491,7 @@ body
 }
 #ylun_discord
 {
-   left: 674px;
+   left: 706px;
    top: 46px;
    width: 33px;
    height: 32px;
@@ -3348,7 +3516,7 @@ body
 }
 #ylun_blueskye
 {
-   left: 619px;
+   left: 651px;
    top: 43px;
    width: 33px;
    height: 34px;
@@ -3358,7 +3526,7 @@ body
 #wb_TextMenu1
 {
    left: 50px;
-   top: 109px;
+   top: 101px;
    width: 1183px;
    height: 54px;
    visibility: visible;
@@ -3419,24 +3587,6 @@ body
    margin: 0;
    padding: 0;
    text-align: justify;
-}
-#RollOver9
-{
-   left: 740px;
-   top: 497px;
-   width: 193px;
-   height: 61px;
-   visibility: visible;
-   display: inline;
-}
-#RollOver10
-{
-   left: 965px;
-   top: 496px;
-   width: 193px;
-   height: 62px;
-   visibility: visible;
-   display: inline;
 }
 #wb_YouTube1
 {
@@ -3796,38 +3946,6 @@ body
    visibility: hidden;
    display: none;
 }
-#wb_Text2
-{
-   left: 50px;
-   top: 206px;
-   width: 1183px;
-   height: 18px;
-   visibility: visible;
-   display: inline;
-}
-#wb_Text2
-{
-   font-size: 16px;
-   margin: 0;
-   padding: 0;
-   text-align: center;
-}
-#wb_Text4
-{
-   left: 50px;
-   top: 228px;
-   width: 1180px;
-   height: 18px;
-   visibility: visible;
-   display: inline;
-}
-#wb_Text4
-{
-   font-size: 16px;
-   margin: 0;
-   padding: 0;
-   text-align: center;
-}
 #wb_Heading4
 {
    left: 50px;
@@ -4153,6 +4271,68 @@ body
    visibility: visible;
    display: inline;
 }
+#bg_nitendo_button
+{
+   left: 745px;
+   top: 534px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_xbox_button
+{
+   left: 833px;
+   top: 534px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_playstation_button
+{
+   left: 921px;
+   top: 534px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_steam_button
+{
+   left: 1009px;
+   top: 534px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_googleplay_button
+{
+   left: 1095px;
+   top: 534px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#wb_Text7
+{
+   left: 660px;
+   top: 457px;
+   width: 570px;
+   height: 52px;
+   visibility: visible;
+   display: inline;
+   box-shadow: 0px 0px 0px #000000;
+}
+#wb_Text7
+{
+   font-size: 43px;
+   margin: 0;
+   padding: 0;
+   text-align: center;
+}
 }
 @media only screen and (min-width: 768px) and (max-width: 1279px)
 {
@@ -4181,7 +4361,7 @@ body
 {
    left: 0px;
    top: 2898px;
-   height: 218px;
+   height: 259px;
    visibility: visible;
    display: block;
 }
@@ -4260,7 +4440,7 @@ body
    left: 50px;
    top: 131px;
    width: 668px;
-   height: 16px;
+   height: 128px;
    visibility: visible;
    display: inline;
 }
@@ -4284,26 +4464,26 @@ body
 }
 #ylun_x
 {
-   left: 276px;
-   top: 30px;
+   left: 275px;
+   top: 26px;
    width: 33px;
-   height: 34px;
+   height: 32px;
    visibility: visible;
    display: inline;
 }
 #ylun_insta
 {
-   left: 343px;
-   top: 30px;
+   left: 337px;
+   top: 26px;
    width: 33px;
-   height: 34px;
+   height: 32px;
    visibility: visible;
    display: inline;
 }
 #ylun_discord
 {
-   left: 461px;
-   top: 32px;
+   left: 460px;
+   top: 26px;
    width: 33px;
    height: 32px;
    visibility: visible;
@@ -4327,8 +4507,8 @@ body
 }
 #ylun_blueskye
 {
-   left: 408px;
-   top: 32px;
+   left: 399px;
+   top: 26px;
    width: 33px;
    height: 32px;
    visibility: visible;
@@ -4337,7 +4517,7 @@ body
 #wb_TextMenu1
 {
    left: 50px;
-   top: 87px;
+   top: 84px;
    width: 670px;
    height: 38px;
    visibility: visible;
@@ -4385,7 +4565,7 @@ body
 #wb_Text3
 {
    left: 50px;
-   top: 785px;
+   top: 925px;
    width: 668px;
    height: 100px;
    visibility: visible;
@@ -4398,24 +4578,6 @@ body
    margin: 0;
    padding: 0;
    text-align: justify;
-}
-#RollOver9
-{
-   left: 151px;
-   top: 918px;
-   width: 193px;
-   height: 61px;
-   visibility: visible;
-   display: inline;
-}
-#RollOver10
-{
-   left: 403px;
-   top: 917px;
-   width: 193px;
-   height: 62px;
-   visibility: visible;
-   display: inline;
 }
 #wb_YouTube1
 {
@@ -4775,38 +4937,6 @@ body
    visibility: hidden;
    display: none;
 }
-#wb_Text2
-{
-   left: 50px;
-   top: 152px;
-   width: 670px;
-   height: 32px;
-   visibility: visible;
-   display: inline;
-}
-#wb_Text2
-{
-   font-size: 13px;
-   margin: 0;
-   padding: 0;
-   text-align: center;
-}
-#wb_Text4
-{
-   left: 52px;
-   top: 192px;
-   width: 667px;
-   height: 16px;
-   visibility: visible;
-   display: inline;
-}
-#wb_Text4
-{
-   font-size: 13px;
-   margin: 0;
-   padding: 0;
-   text-align: center;
-}
 #wb_Heading4
 {
    left: 50px;
@@ -4919,8 +5049,8 @@ body
 }
 #wb_Text6
 {
-   left: 50px;
-   top: 699px;
+   left: 51px;
+   top: 839px;
    width: 668px;
    height: 50px;
    visibility: visible;
@@ -5132,6 +5262,68 @@ body
    visibility: hidden;
    display: none;
 }
+#bg_nitendo_button
+{
+   left: 179px;
+   top: 743px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_xbox_button
+{
+   left: 265px;
+   top: 743px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_playstation_button
+{
+   left: 351px;
+   top: 744px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_steam_button
+{
+   left: 437px;
+   top: 743px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_googleplay_button
+{
+   left: 523px;
+   top: 743px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#wb_Text7
+{
+   left: 49px;
+   top: 675px;
+   width: 668px;
+   height: 41px;
+   visibility: visible;
+   display: inline;
+   box-shadow: 0px 0px 0px #4F4F4F;
+}
+#wb_Text7
+{
+   font-size: 35px;
+   margin: 0;
+   padding: 0;
+   text-align: center;
+}
 }
 @media only screen and (max-width: 767px)
 {
@@ -5160,7 +5352,7 @@ body
 {
    left: 0px;
    top: 2898px;
-   height: 185px;
+   height: 215px;
    visibility: visible;
    display: block;
 }
@@ -5239,7 +5431,7 @@ body
    left: 10px;
    top: 125px;
    width: 354px;
-   height: 10px;
+   height: 90px;
    visibility: visible;
    display: inline;
 }
@@ -5263,8 +5455,8 @@ body
 }
 #ylun_x
 {
-   left: 77px;
-   top: 28px;
+   left: 80px;
+   top: 24px;
    width: 28px;
    height: 28px;
    visibility: visible;
@@ -5272,8 +5464,8 @@ body
 }
 #ylun_insta
 {
-   left: 144px;
-   top: 28px;
+   left: 142px;
+   top: 24px;
    width: 28px;
    height: 28px;
    visibility: visible;
@@ -5281,8 +5473,8 @@ body
 }
 #ylun_discord
 {
-   left: 262px;
-   top: 28px;
+   left: 265px;
+   top: 24px;
    width: 28px;
    height: 28px;
    visibility: visible;
@@ -5306,8 +5498,8 @@ body
 }
 #ylun_blueskye
 {
-   left: 209px;
-   top: 28px;
+   left: 204px;
+   top: 24px;
    width: 28px;
    height: 28px;
    visibility: visible;
@@ -5316,7 +5508,7 @@ body
 #wb_TextMenu1
 {
    left: 9px;
-   top: 87px;
+   top: 77px;
    width: 354px;
    height: 28px;
    visibility: visible;
@@ -5364,7 +5556,7 @@ body
 #wb_Text3
 {
    left: 11px;
-   top: 606px;
+   top: 786px;
    width: 355px;
    height: 225px;
    visibility: visible;
@@ -5377,24 +5569,6 @@ body
    margin: 0;
    padding: 0;
    text-align: center;
-}
-#RollOver9
-{
-   left: 70px;
-   top: 918px;
-   width: 193px;
-   height: 61px;
-   visibility: visible;
-   display: inline;
-}
-#RollOver10
-{
-   left: 70px;
-   top: 996px;
-   width: 193px;
-   height: 62px;
-   visibility: visible;
-   display: inline;
 }
 #wb_YouTube1
 {
@@ -5754,38 +5928,6 @@ body
    visibility: hidden;
    display: none;
 }
-#wb_Text2
-{
-   left: 11px;
-   top: 140px;
-   width: 354px;
-   height: 20px;
-   visibility: visible;
-   display: inline;
-}
-#wb_Text2
-{
-   font-size: 8px;
-   margin: 0;
-   padding: 0;
-   text-align: center;
-}
-#wb_Text4
-{
-   left: 11px;
-   top: 164px;
-   width: 354px;
-   height: 10px;
-   visibility: visible;
-   display: inline;
-}
-#wb_Text4
-{
-   font-size: 8px;
-   margin: 0;
-   padding: 0;
-   text-align: center;
-}
 #wb_Heading4
 {
    left: 10px;
@@ -5899,7 +6041,7 @@ body
 #wb_Text6
 {
    left: 9px;
-   top: 509px;
+   top: 689px;
    width: 355px;
    height: 62px;
    visibility: visible;
@@ -6110,5 +6252,67 @@ body
    height: 34px;
    visibility: hidden;
    display: none;
+}
+#bg_nitendo_button
+{
+   left: 11px;
+   top: 567px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_xbox_button
+{
+   left: 83px;
+   top: 567px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_playstation_button
+{
+   left: 155px;
+   top: 567px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_steam_button
+{
+   left: 227px;
+   top: 567px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#bg_googleplay_button
+{
+   left: 297px;
+   top: 567px;
+   width: 68px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+}
+#wb_Text7
+{
+   left: 9px;
+   top: 509px;
+   width: 355px;
+   height: 25px;
+   visibility: visible;
+   display: inline;
+   box-shadow: 0px 0px 0px #4F4F4F;
+}
+#wb_Text7
+{
+   font-size: 21px;
+   margin: 0;
+   padding: 0;
+   text-align: center;
 }
 }
